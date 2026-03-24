@@ -1,0 +1,3614 @@
+<!DOCTYPE html><html lang="en"><head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>zinko's space</title>
+  <meta name="description" content="IXL is the world's most popular subscription-based learning site for K–12. Used by over 17 million students, IXL provides personalized learning in more than 17,000 topics, covering math, language arts, science, social studies, and Spanish. Interactive questions, awards, and certificates keep kids motivated as they master skills.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IXL | Math, Language Arts, Science, Social Studies, and Spanish">
+  <meta property="og:description" content="IXL is the world's most popular subscription-based learning site for K–12. Used by over 17 million students, IXL provides personalized learning in more than 17,000 topics, covering math, language arts, science, social studies, and Spanish. Interactive questions, awards, and certificates keep kids motivated as they master skills.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="IXL | Math, Language Arts, Science, Social Studies, and Spanish">
+  <meta name="twitter:description" content="IXL is the world's most popular subscription-based learning site for K–12. Used by over 17 million students, IXL provides personalized learning in more than 17,000 topics, covering math, language arts, science, social studies, and Spanish. Interactive questions, awards, and certificates keep kids motivated as they master skills.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="assets/css/css2" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme-manager.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/tab-cloak.js"></script>
+</head>
+<body class="page-home">
+  <div id="home" class="app-shell">
+    <main class="home-shell">
+      <section id="homeCenter" class="home-center">
+        <h1 class="home-brand">zinko's space</h1>
+        <p class="home-sub">discord.gg/zinko</p>
+        <div class="home-icon-row">
+          <button id="homeGamesBtn" class="home-games-logo" type="button" aria-label="Open activities">
+            <img src="assets/img/games.svg" alt="">
+          </button>
+          <button id="homeAppsBtn" class="home-apps-logo" type="button" aria-label="Open apps">
+            <svg viewBox="0 0 24 24" role="img" focusable="false">
+              <path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"></path>
+            </svg>
+          </button>
+          <a href="https://discord.gg/zinko" class="home-discord-logo" aria-label="Open Discord" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/discord.svg" alt="">
+          </a>
+        </div>
+        <form id="homeProxyForm" class="home-proxy-form">
+          <input id="homeProxyInput" type="text" placeholder="search or enter website...">
+          <button type="submit">open</button>
+        </form>
+        <div id="homeFastLaunch" class="home-fast-launch" aria-label="Fast launch"></div>
+      </section>
+
+      <section id="gamesSection" class="games-section games-shell" style="display:none;">
+        <div class="games-shell-head">
+          <input id="searchInput" type="text" placeholder="search activities...">
+        </div>
+      <h2 class="section-title">activities</h2>
+      <div id="recentBar" class="recent-bar" style="display:none;">
+        <div class="recent-bar-head">
+          <h3>recently played</h3>
+          <button id="clearRecentBtn" class="recent-clear" type="button">clear</button>
+        </div>
+        <div id="recentList" class="recent-list"></div>
+      </div>
+      <div id="activitiesList" class="games-grid"></div>
+      </section>
+
+      <section id="appsSection" class="apps-section apps-shell" style="display:none;">
+        <h2 class="section-title">apps</h2>
+        <p class="apps-sub">quick launch</p>
+        <div id="appsList" class="apps-grid"></div>
+      </section>
+
+      <section id="settingsSection" class="settings-wrap settings-shell" style="display:none;">
+        <section class="settings-panel">
+          <h1>site themes</h1>
+          <p>Choose a theme for the whole site.</p>
+
+          <div class="cloak-preset-box">
+            <label for="themeSelect">Theme</label>
+            <select id="themeSelect" class="cloak-select">
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+              <option value="miku">Hatsune Miku</option>
+              <option value="teto">Purple</option>
+            </select>
+            <p id="themeStatus" class="cloak-status"></p>
+          </div>
+
+          <h1>proxy search</h1>
+          <p>Choose the search engine used when you type plain text in the proxy bar.</p>
+
+          <div class="cloak-preset-box">
+            <label for="searchEngineSelect">Search engine</label>
+            <select id="searchEngineSelect" class="cloak-select">
+              <option value="duckduckgo">DuckDuckGo</option>
+              <option value="google">Google</option>
+              <option value="brave">Brave Search</option>
+              <option value="bing">Bing</option>
+              <option value="startpage">Startpage</option>
+            </select>
+            <p id="searchEngineStatus" class="cloak-status"></p>
+          </div>
+
+          <h1>tab cloak settings</h1>
+          <p>Pick a preset or create your own title and favicon.</p>
+
+          <div class="cloak-preset-box">
+            <label for="cloakSelect">Preset cloak</label>
+            <select id="cloakSelect" class="cloak-select"></select>
+            <button id="applyPresetBtn" class="cloak-btn cloak-btn-primary" type="button">apply preset</button>
+          </div>
+
+          <div class="custom-cloak-box">
+            <label for="customTitle">Custom tab title</label>
+            <input id="customTitle" type="text" placeholder="Google Docs">
+
+            <label for="customFavicon">Custom favicon URL</label>
+            <input id="customFavicon" type="text" placeholder="https://example.com/favicon.ico">
+
+            <div class="custom-actions">
+              <button id="saveCustomBtn" class="cloak-btn cloak-btn-primary" type="button">save custom cloak</button>
+              <button id="resetCloakBtn" class="cloak-btn cloak-btn-muted" type="button">reset to default</button>
+            </div>
+          </div>
+
+          <p id="cloakStatus" class="cloak-status"></p>
+
+          <div class="cloak-preset-box">
+            <label>Activity save backup</label>
+            <p>Export your site save data to a file, then import it later to restore progress.</p>
+            <div class="custom-actions">
+              <button id="exportDataBtn" class="cloak-btn cloak-btn-primary" type="button">export data</button>
+              <button id="importDataBtn" class="cloak-btn cloak-btn-muted" type="button">import data</button>
+              <input id="importDataInput" type="file" accept=".json,application/json" hidden="">
+            </div>
+            <p id="dataStatus" class="cloak-status"></p>
+          </div>
+
+          <div class="cloak-preset-box">
+            <label>Keyboard shortcuts</label>
+            <p><strong>'</strong> opens Google in a new tab.</p>
+          </div>
+        </section>
+      </section>
+
+      <section id="accountsSection" class="settings-wrap settings-shell" style="display:none;">
+        <section class="settings-panel">
+          <h1 id="accountSectionTitle">account</h1>
+          <p id="accountSectionSubtitle">Create an account to sync your save data and profile.</p>
+
+          <div id="accountAuthBox" class="cloak-preset-box account-auth-card">
+            <label for="accountEmail">Email</label>
+            <input id="accountEmail" type="email" placeholder="you@example.com">
+            <label for="accountPassword">Password</label>
+            <input id="accountPassword" type="password" placeholder="minimum 6 characters">
+            <label for="accountSignupUsername">Username</label>
+            <input id="accountSignupUsername" type="text" placeholder="your display name">
+            <div class="custom-actions">
+              <button id="accountSignupBtn" class="cloak-btn cloak-btn-primary" type="button">sign up</button>
+              <button id="accountLoginBtn" class="cloak-btn cloak-btn-muted" type="button">log in</button>
+            </div>
+            <p id="accountAuthStatus" class="cloak-status"></p>
+          </div>
+
+          <div id="accountManageBox" class="cloak-preset-box account-manage-card" style="display:none;">
+            <label>Signed in as</label>
+            <p id="accountIdentity" class="cloak-status"></p>
+            <div class="account-preview">
+              <div class="account-banner-preview">
+                <img id="accountPreviewBanner" alt="Account banner preview">
+              </div>
+              <div class="account-avatar-row">
+                <img id="accountPreviewPfp" alt="Account profile picture preview">
+                <div class="account-preview-meta">
+                  <strong id="accountPreviewUsername">user</strong>
+                  <span id="accountPreviewEmail"></span>
+                </div>
+              </div>
+            </div>
+            <label for="accountProfileUsername">Username</label>
+            <input id="accountProfileUsername" type="text" placeholder="display name">
+            <label for="accountProfilePfp">Profile picture URL</label>
+            <input id="accountProfilePfp" type="text" placeholder="https://example.com/pfp.png">
+            <div class="custom-actions">
+              <button id="accountUploadPfpBtn" class="cloak-btn cloak-btn-muted" type="button">upload pfp</button>
+              <input id="accountUploadPfpInput" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden="">
+            </div>
+            <label for="accountProfileBanner">Banner URL</label>
+            <input id="accountProfileBanner" type="text" placeholder="https://example.com/banner.jpg">
+            <div class="custom-actions">
+              <button id="accountUploadBannerBtn" class="cloak-btn cloak-btn-muted" type="button">upload banner</button>
+              <input id="accountUploadBannerInput" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden="">
+            </div>
+            <div class="custom-actions">
+              <button id="accountSaveProfileBtn" class="cloak-btn cloak-btn-primary" type="button">save profile</button>
+              <button id="accountCloudSaveBtn" class="cloak-btn cloak-btn-muted" type="button">cloud save</button>
+              <button id="accountCloudLoadBtn" class="cloak-btn cloak-btn-muted" type="button">cloud load</button>
+              <button id="accountLogoutBtn" class="cloak-btn cloak-btn-muted" type="button">log out</button>
+            </div>
+            <p id="accountManageStatus" class="cloak-status"></p>
+
+            <div id="accountSocialBox" class="account-social-box">
+              <div class="account-social-head">
+                <strong>friends</strong>
+                <button id="accountRefreshFriendsBtn" class="cloak-btn cloak-btn-muted" type="button">refresh</button>
+              </div>
+              <p id="accountSocialStatus" class="cloak-status">sign in to manage friends.</p>
+              <div class="account-social-grid">
+                <section class="account-social-column">
+                  <h2>friends</h2>
+                  <div id="accountFriendsList" class="account-social-list"></div>
+                </section>
+                <section class="account-social-column">
+                  <h2>incoming</h2>
+                  <div id="accountIncomingList" class="account-social-list"></div>
+                </section>
+                <section class="account-social-column">
+                  <h2>outgoing</h2>
+                  <div id="accountOutgoingList" class="account-social-list"></div>
+                </section>
+              </div>
+            </div>
+          </div>
+
+          <div id="adminPanel" class="cloak-preset-box chat-admin-panel" style="display:none;">
+            <label>Admin panel</label>
+            <p id="adminAccessNote" class="cloak-status">admin tools</p>
+
+            <label for="adminUserQuery">Find user</label>
+            <input id="adminUserQuery" type="text" placeholder="username, email, or user id">
+            <div class="custom-actions">
+              <button id="adminLookupBtn" class="cloak-btn cloak-btn-primary" type="button">lookup user</button>
+            </div>
+            <p id="adminLookupStatus" class="cloak-status"></p>
+
+            <div id="adminResult" class="chat-admin-result" style="display:none;">
+              <div id="adminResultMeta" class="chat-admin-result-meta"></div>
+
+              <label for="adminResetUsername">Reset username</label>
+              <input id="adminResetUsername" type="text" placeholder="leave blank to auto-generate">
+
+              <label for="adminResetPassword">Reset password</label>
+              <input id="adminResetPassword" type="text" placeholder="new password">
+
+              <label for="adminBadgeSelect">Badge</label>
+              <select id="adminBadgeSelect" class="cloak-select">
+                <option value="verified">verified</option>
+                <option value="friend">friend</option>
+                <option value="heart">heart</option>
+                <option value="staff">staff</option>
+              </select>
+
+              <div class="custom-actions">
+                <button id="adminBanBtn" class="cloak-btn cloak-btn-primary" type="button">ban</button>
+                <button id="adminUnbanBtn" class="cloak-btn cloak-btn-muted" type="button">unban</button>
+                <button id="adminDeleteMessagesBtn" class="cloak-btn cloak-btn-muted" type="button">delete chat</button>
+              </div>
+              <div class="custom-actions">
+                <button id="adminResetUsernameBtn" class="cloak-btn cloak-btn-muted" type="button">reset username</button>
+                <button id="adminResetPasswordBtn" class="cloak-btn cloak-btn-muted" type="button">reset password</button>
+              </div>
+              <div class="custom-actions">
+                <button id="adminAddBadgeBtn" class="cloak-btn cloak-btn-muted" type="button">add badge</button>
+                <button id="adminRemoveBadgeBtn" class="cloak-btn cloak-btn-muted" type="button">remove badge</button>
+              </div>
+            </div>
+
+            <label for="adminUpdateText">Post site update</label>
+            <textarea id="adminUpdateText" class="chat-admin-textarea" placeholder="write a site update for chat..."></textarea>
+            <div class="custom-actions">
+              <button id="adminPostUpdateBtn" class="cloak-btn cloak-btn-primary" type="button">post update</button>
+            </div>
+            <p id="adminActionStatus" class="cloak-status"></p>
+          </div>
+        </section>
+      </section>
+
+      <section id="usersSection" class="settings-wrap settings-shell users-shell" style="display:none;">
+        <section class="settings-panel">
+          <h1>users</h1>
+          <p>browse accounts on the site.</p>
+          <div class="users-toolbar">
+            <input id="usersSearchInput" class="users-search-input" type="text" placeholder="search users...">
+            <p id="usersStatus" class="cloak-status">sign in to browse users.</p>
+          </div>
+          <div id="usersList" class="users-list"></div>
+        </section>
+      </section>
+
+      <section id="chatSection" class="settings-wrap settings-shell chat-shell" style="display:none;">
+        <section class="settings-panel">
+          <h1>chat</h1>
+          <p>#general live chat</p>
+          <div class="chat-box">
+            <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+            <div class="chat-status-row">
+              <p id="chatStatus" class="cloak-status">Loading chat...</p>
+              <button id="chatReconnectBtn" class="cloak-btn cloak-btn-muted" type="button" hidden="">reconnect</button>
+            </div>
+            <form id="chatForm" class="chat-form">
+              <input id="chatInput" type="text" maxlength="280" placeholder="Sign in to send a message..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+              <button id="chatSendBtn" class="cloak-btn cloak-btn-primary" type="submit">send</button>
+            </form>
+          </div>
+        </section>
+      </section>
+
+      <section id="creditsSection" class="settings-wrap settings-shell credits-shell" style="display:none;">
+        <section class="settings-panel">
+          <h1>credits</h1>
+          <p>credits for the site and its components</p>
+          <div class="cloak-preset-box">
+            <p>web ports: https://webport.ing/</p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <aside class="side-nav" aria-label="Sidebar navigation">
+      <button id="navHome" class="side-btn active" type="button" aria-label="Home">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M12 3.7 3.8 10v10.3h5.4v-6.2h5.6v6.2h5.4V10L12 3.7Zm0-2.3 10.2 7.8v13.1h-9.4v-6.2h-1.6v6.2H1.8V9.2L12 1.4Z"></path>
+        </svg>
+      </button>
+      <button id="navGames" class="side-btn" type="button" aria-label="Activities">
+        <img src="assets/img/games.svg" alt="">
+      </button>
+      <button id="navApps" class="side-btn" type="button" aria-label="Apps">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"></path>
+        </svg>
+      </button>
+      <a href="https://discord.gg/zinko" class="side-btn side-link side-btn-discord" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+        <img src="assets/img/discord.svg" alt="">
+      </a>
+      <button id="navUsers" class="side-btn" type="button" aria-label="Users">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M9 11a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm6 1.3a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6ZM3 18.8C3 16.1 5.7 14 9 14s6 2.1 6 4.8c0 .7-.5 1.2-1.2 1.2H4.2c-.7 0-1.2-.5-1.2-1.2Zm13.2.2c.1-1.9-1-3.5-2.6-4.5 2.8.2 5.4 1.8 5.4 4.1 0 .8-.6 1.4-1.4 1.4h-1.4Z"></path>
+        </svg>
+      </button>
+      <button id="navChat" class="side-btn" type="button" aria-label="Chat">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M4.5 4h15A2.5 2.5 0 0 1 22 6.5v8A2.5 2.5 0 0 1 19.5 17H8l-4.5 3v-3A2.5 2.5 0 0 1 1 14.5v-8A2.5 2.5 0 0 1 3.5 4h1Zm2.2 5.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Zm5.3 0a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Zm5.3 0a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Z"></path>
+        </svg>
+      </button>
+      <button id="navAccount" class="side-btn" type="button" aria-label="Account">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.2c-4.1 0-7.8 2.1-9.6 5.5-.3.6.1 1.3.8 1.3h17.6c.7 0 1.1-.7.8-1.3-1.8-3.4-5.5-5.5-9.6-5.5Z"></path>
+        </svg>
+      </button>
+      <button id="navSettings" class="side-btn" type="button" aria-label="Settings">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M10.3 2h3.4l.4 2a8 8 0 0 1 1.5.6l1.8-1.1 2.4 2.4-1.1 1.8c.2.5.4 1 .6 1.5l2 .4V13l-2 .4a8 8 0 0 1-.6 1.5l1.1 1.8-2.4 2.4-1.8-1.1a8 8 0 0 1-1.5.6l-.4 2h-3.4l-.4-2a8 8 0 0 1-1.5-.6l-1.8 1.1-2.4-2.4 1.1-1.8a8 8 0 0 1-.6-1.5l-2-.4V9.8l2-.4c.1-.5.3-1 .6-1.5L4.4 6l2.4-2.4 1.8 1.1a8 8 0 0 1 1.5-.6l.4-2Zm1.7 6a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"></path>
+        </svg>
+      </button>
+      <button id="navCredits" class="side-btn" type="button" aria-label="Credits">
+        <svg viewBox="0 0 24 24" role="img" focusable="false">
+          <path d="M12 2.2a9.8 9.8 0 1 0 0 19.6 9.8 9.8 0 0 0 0-19.6Zm0 1.8a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm0 3.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Zm-1.1 4h2.2v6h-2.2v-6Z"></path>
+        </svg>
+      </button>
+    </aside>
+  </div>
+
+  <div id="loadingScreen" class="loading-screen" style="display:none;">
+    <div class="loader-box">
+      <div class="spinner"></div>
+      <h2 id="loadingText">loading...</h2>
+    </div>
+  </div>
+
+  <div id="activitiesPage" class="game-page" style="display:none;">
+    <div class="game-topbar">
+      <button class="back-btn" onclick="goBack()">⬅ back</button>
+      <div id="activityTitle" class="game-title"></div>
+      <div id="proxyToolbar" class="proxy-toolbar" style="display:none;">
+        <button id="proxyBackBtn" class="proxy-toolbar-btn" onclick="proxyBackNav()" title="Back">⟵</button>
+        <button id="proxyForwardBtn" class="proxy-toolbar-btn" onclick="proxyForwardNav()" title="Forward">⟶</button>
+        <button id="proxyRefreshBtn" class="proxy-toolbar-btn" onclick="proxyRefreshNav()" title="Refresh">⟳</button>
+        <button id="proxyStopBtn" class="proxy-toolbar-btn" onclick="proxyStopNav()" title="Stop">⨯</button>
+        <button id="proxyHomeBtn" class="proxy-toolbar-btn" onclick="proxyHomeNav()" title="Home">⌂</button>
+        <input id="proxyUrlBar" class="proxy-toolbar-input" type="text" placeholder="enter url...">
+        <button class="proxy-toolbar-go" onclick="proxyGoFromBar()">go</button>
+        <button class="proxy-toolbar-btn proxy-toolbar-util" onclick="proxyCopyCurrent()" title="Copy URL">⧉</button>
+        <button class="proxy-toolbar-btn proxy-toolbar-util" onclick="proxyOpenExternal()" title="Open in new tab">↗</button>
+      </div>
+      <button class="fullscreen-btn" onclick="goFullscreen()">⛶ fullscreen</button>
+    </div>
+    <iframe id="gameFrame" class="game-frame"></iframe>
+    <iframe id="proxyFrame" class="game-frame" style="display:none;"></iframe>
+    <div id="proxyLoadingOverlay" class="proxy-loading-overlay" style="display:none;">
+      <div class="proxy-loading-card">
+        <img id="proxyLoadingGif" class="proxy-loading-gif" src="assets/img/cat-loading.gif" alt="Loading" loading="eager" onerror="this.style.display='none';document.getElementById('proxyLoadingFallback').style.display='block';">
+        <div id="proxyLoadingFallback" class="proxy-loading-shimmer" style="display:none;"></div>
+        <div class="proxy-loading-meta">
+          <span class="proxy-loading-spinner" aria-hidden="true"></span>
+          <span id="proxyLoadingStage" class="proxy-loading-stage">initializing tunnel</span>
+          <span id="proxyLoadingHost" class="proxy-loading-host"></span>
+        </div>
+        <p id="proxyLoadingText">loading proxy page...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/g.js"></script>
+
+  <script>
+    const activitiesList = document.getElementById("activitiesList");
+    const homeCenter = document.getElementById("homeCenter");
+    const gamesSection = document.getElementById("gamesSection");
+    const appsSection = document.getElementById("appsSection");
+    const appsList = document.getElementById("appsList");
+    const settingsSection = document.getElementById("settingsSection");
+    const accountsSection = document.getElementById("accountsSection");
+    const usersSection = document.getElementById("usersSection");
+    const chatSection = document.getElementById("chatSection");
+    const creditsSection = document.getElementById("creditsSection");
+    const homeGamesBtn = document.getElementById("homeGamesBtn");
+    const homeAppsBtn = document.getElementById("homeAppsBtn");
+    const navHome = document.getElementById("navHome");
+    const navGames = document.getElementById("navGames");
+    const navApps = document.getElementById("navApps");
+    const navUsers = document.getElementById("navUsers");
+    const navChat = document.getElementById("navChat");
+    const navAccount = document.getElementById("navAccount");
+    const navSettings = document.getElementById("navSettings");
+    const navCredits = document.getElementById("navCredits");
+    const recentBar = document.getElementById("recentBar");
+    const recentList = document.getElementById("recentList");
+    const clearRecentBtn = document.getElementById("clearRecentBtn");
+    const searchInput = document.getElementById("searchInput");
+    const homeProxyForm = document.getElementById("homeProxyForm");
+    const homeProxyInput = document.getElementById("homeProxyInput");
+    const homeFastLaunch = document.getElementById("homeFastLaunch");
+    const usersSearchInput = document.getElementById("usersSearchInput");
+    const usersStatus = document.getElementById("usersStatus");
+    const usersList = document.getElementById("usersList");
+    const themeToggle = document.getElementById("themeToggle");
+
+    (() => {
+      const baseThemeApi = window.SiteTheme;
+      if (!baseThemeApi || baseThemeApi.__purplePatched) return;
+      const originalGetTheme = baseThemeApi.getTheme;
+      const originalSetTheme = baseThemeApi.setTheme;
+      const themeKey = baseThemeApi.THEME_KEY || "theme";
+
+      function normalizeExtendedTheme(theme) {
+        if (theme === "purple") return "teto";
+        return theme;
+      }
+
+      baseThemeApi.getTheme = function getThemePatched() {
+        try {
+          const saved = localStorage.getItem(themeKey);
+          if (saved === "purple") return "teto";
+        } catch {}
+        return normalizeExtendedTheme(originalGetTheme());
+      };
+
+      baseThemeApi.setTheme = function setThemePatched(theme, options = {}) {
+        if (theme !== "purple" && theme !== "teto") {
+          document.body.classList.remove("theme-purple");
+          return normalizeExtendedTheme(originalSetTheme(theme, options));
+        }
+
+        const { persist = true } = options;
+        document.body.classList.remove("theme-dark", "theme-miku", "theme-teto", "theme-meiko", "theme-show-miku-plush");
+        document.body.classList.add("theme-purple");
+
+        if (persist) {
+          try {
+            localStorage.setItem(themeKey, "teto");
+          } catch {}
+        }
+
+        if (typeof baseThemeApi.refresh === "function") {
+          baseThemeApi.refresh();
+        }
+
+        return "teto";
+      };
+
+      baseThemeApi.__purplePatched = true;
+    })();
+    const RECENT_KEY = "recentGameIds";
+    const LEGACY_RECENT_KEY = "recentGames";
+    const RECENT_LIMIT = 12;
+    const UPDATED_BADGE_DAYS = 14;
+    const MIN_SKELETON_MS = 450;
+    const PROXY_SW_VERSION = "20260322s9";
+    const PROXY_ASSET_VERSION = "20260322s6";
+    const PROXY_BAREMUX_INDEX_URL = "/js/baremux-index.js";
+    const PROXY_BAREMUX_WORKER_URL = "/js/baremux-worker.js";
+    const SCRAMJET_PREFIX = "/service/";
+    const SCRAMJET_RUNTIME_STATE_KEY = "proxy:scramjetRuntimeState";
+    const SCRAMJET_CONTROL_RELOAD_KEY = "proxy:scramjetControlReload";
+    const PROXY_TRANSPORT_KEY = "proxy:transport";
+    const SCRAMJET_DB_NAME = "$scramjet-old";
+    const SCRAMJET_DB_VERSION = 2;
+    const SCRAMJET_DB_STORES = [
+      "config",
+      "cookies",
+      "redirectTrackers",
+      "referrerPolicies",
+      "publicSuffixList"
+    ];
+    const SCRAMJET_CONFIG = {
+      prefix: SCRAMJET_PREFIX,
+      files: {
+        wasm: `/scramjet.wasm.wasm?v=${PROXY_ASSET_VERSION}`,
+        all: `/scramjet.all.js?v=${PROXY_ASSET_VERSION}`,
+        sync: `/scramjet.sync.js?v=${PROXY_ASSET_VERSION}`
+      }
+    };
+    const SCRAMJET_RUNTIME_FETCH_CANDIDATES = {
+      all: [SCRAMJET_CONFIG.files.all, "/scramjet.all.js", `/scramjet.all.v${PROXY_ASSET_VERSION}.js`],
+      sync: [SCRAMJET_CONFIG.files.sync, "/scramjet.sync.js", `/scramjet.sync.v${PROXY_ASSET_VERSION}.js`],
+      wasm: [SCRAMJET_CONFIG.files.wasm, "/scramjet.wasm.wasm", `/scramjet.wasm.v${PROXY_ASSET_VERSION}.wasm`]
+    };
+    const TRANSPORTS = {
+      baremod: {
+        id: "baremod",
+        path: "/baremod/index.mjs",
+        args: () => [`${location.protocol === "https:" ? "https" : "http"}://${location.host}/bare/`]
+      },
+      libcurl: {
+        id: "libcurl",
+        path: "/libcurl/index.mjs",
+        args: () => [
+          {
+            websocket: `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/wisp/`
+          }
+        ]
+      }
+    };
+    const DEFAULT_TRANSPORT_ID = "baremod";
+    const TRANSPORT_FALLBACK_ORDER = ["baremod", "libcurl"];
+    const QUICK_APPS = [
+      { name: "roblox", image: "roblox.png", url: "https://76.ip.nowgg.fun/apps/a/19900/b.html" },
+      { name: "Discord", image: "6.png", url: "https://discord.com/app" },
+      { name: "TikTok", image: "3.png", url: "https://www.tiktok.com/" },
+      { name: "Snapchat", image: "snapchat.png", url: "https://web.snapchat.com/" },
+      { name: "Instagram", image: "instagram.png", url: "https://www.instagram.com/" },
+      { name: "X", image: "x.png", url: "https://x.com/" },
+      { name: "Twitch", image: "4.png", url: "https://www.twitch.tv/" },
+      { name: "YouTube", image: "5.png", url: "https://www.youtube.com/" },
+      { name: "Spotify", image: "spotify.png", url: "https://open.spotify.com/" },
+      { name: "Pinterest", image: "pinterest.png", url: "https://www.pinterest.com/" },
+      { name: "movies", image: "2.png", url: "https://watch.spencerdevs.xyz/" },
+      { name: "ai", image: "1.png", url: "https://toolbaz.com/writer/chat-gpt-alternative" }
+    ];
+    const HOME_FAST_LAUNCH = [
+      { name: "AI", image: "1.png", url: "https://toolbaz.com/writer/chat-gpt-alternative" },
+      { name: "Movies", image: "2.png", url: "https://watch.spencerdevs.xyz/" },
+      { name: "TikTok", image: "3.png", url: "https://www.tiktok.com/" },
+      { name: "Twitch", image: "4.png", url: "https://www.twitch.tv/" },
+      { name: "YouTube", image: "5.png", url: "https://www.youtube.com/" },
+      { name: "Discord", image: "6.png", url: "https://discord.com/app" }
+    ];
+    const GAME_UPDATED_AT = {
+
+    };
+    const PROXY_GAME_ENTRIES = [
+      {
+        title: "my femboy roomate",
+        normalizedTitle: "my femboy roomate",
+        url: "https://ps-itc.superfishing.org/html/12773276/Roommate-Demo-web/index.html",
+        cover: "/images/116.png"
+      }
+    ];
+    let gameFiles = [];
+    let indexedGames = [];
+    let gameById = new Map();
+    let gameIdByFile = new Map();
+    let scramjetReadyPromise = null;
+    let scramjetController = null;
+    let scramjetFrame = null;
+    let bareMuxConnection = null;
+    let currentTransportId = null;
+    let scramjetBootstrapAttemptedReset = false;
+    let activeActivityType = null;
+    let proxyHistory = [];
+    let proxyHistoryIndex = -1;
+    let proxyLocationSyncTimer = null;
+    let proxyLastSyncedUrl = "";
+    let proxyLoadingFallbackTimer = null;
+    let usersSearchDebounce = null;
+    let usersDirectoryLoaded = false;
+
+    function normalizeTransportId(value) {
+      return value === "libcurl" || value === "baremod" ? value : DEFAULT_TRANSPORT_ID;
+    }
+
+    function getSavedTransportId() {
+      try {
+        const rawSavedTransportId = localStorage.getItem(PROXY_TRANSPORT_KEY);
+        const savedTransportId =
+          rawSavedTransportId === "libcurl"
+            ? DEFAULT_TRANSPORT_ID
+            : normalizeTransportId(rawSavedTransportId);
+        if (rawSavedTransportId !== savedTransportId) {
+          localStorage.setItem(PROXY_TRANSPORT_KEY, savedTransportId);
+        }
+        return savedTransportId;
+      } catch {
+        return DEFAULT_TRANSPORT_ID;
+      }
+    }
+
+    function setSavedTransportId(value) {
+      const id = normalizeTransportId(value);
+      currentTransportId = id;
+      try {
+        localStorage.setItem(PROXY_TRANSPORT_KEY, id);
+      } catch {}
+      return id;
+    }
+
+    function getTransportAttemptOrder(preferredTransportId) {
+      const preferred = normalizeTransportId(preferredTransportId);
+      return [preferred, ...TRANSPORT_FALLBACK_ORDER.filter((id) => id !== preferred)];
+    }
+
+    async function loadScript(url) {
+      await new Promise((resolve, reject) => {
+        const existing = document.querySelector(`script[src="${url}"]`);
+        if (existing) {
+          if (existing.dataset.loaded === "true") {
+            resolve();
+            return;
+          }
+          existing.addEventListener("load", resolve, { once: true });
+          existing.addEventListener("error", () => reject(new Error(`Failed to load ${url}`)), { once: true });
+          return;
+        }
+
+        const script = document.createElement("script");
+        script.src = url;
+        script.async = true;
+        script.crossOrigin = "anonymous";
+        script.onload = () => {
+          script.dataset.loaded = "true";
+          resolve();
+        };
+        script.onerror = () => reject(new Error(`Failed to load ${url}`));
+        document.head.appendChild(script);
+      });
+    }
+
+    async function fetchFirstAvailableAsset(urls) {
+      let lastError = null;
+
+      for (const url of urls) {
+        try {
+          const response = await fetch(url, {
+            cache: "no-store",
+            credentials: "same-origin"
+          });
+          if (!response.ok) {
+            throw new Error(`Asset request failed with ${response.status} for ${url}.`);
+          }
+          return url;
+        } catch (error) {
+          lastError = error;
+        }
+      }
+
+      throw lastError || new Error("Failed to fetch required Scramjet asset.");
+    }
+
+    async function ensureScramjetRuntimeAssets() {
+      const [allUrl, syncUrl, wasmUrl] = await Promise.all([
+        fetchFirstAvailableAsset(SCRAMJET_RUNTIME_FETCH_CANDIDATES.all),
+        fetchFirstAvailableAsset(SCRAMJET_RUNTIME_FETCH_CANDIDATES.sync),
+        fetchFirstAvailableAsset(SCRAMJET_RUNTIME_FETCH_CANDIDATES.wasm)
+      ]);
+
+      SCRAMJET_CONFIG.files.all = allUrl;
+      SCRAMJET_CONFIG.files.sync = syncUrl;
+      SCRAMJET_CONFIG.files.wasm = wasmUrl;
+    }
+
+    async function fetchServiceWorkerScript(url) {
+      const response = await fetch(url, {
+        cache: "no-store",
+        credentials: "same-origin"
+      });
+      if (!response.ok) {
+        throw new Error(`Service worker script request failed with ${response.status}.`);
+      }
+      return response;
+    }
+
+    async function waitForRegistrationActivation(registration) {
+      if (registration.active) return;
+      const worker = registration.installing || registration.waiting;
+      if (!worker) return;
+      await new Promise((resolve, reject) => {
+        const onStateChange = () => {
+          if (worker.state === "activated") {
+            worker.removeEventListener("statechange", onStateChange);
+            resolve();
+          } else if (worker.state === "redundant") {
+            worker.removeEventListener("statechange", onStateChange);
+            reject(new Error("Service worker became redundant before activation."));
+          }
+        };
+        worker.addEventListener("statechange", onStateChange);
+        onStateChange();
+      });
+    }
+
+    async function waitForServiceWorkerControl(timeoutMs = 8000) {
+      if (navigator.serviceWorker.controller) return;
+      await new Promise((resolve) => {
+        const timeout = setTimeout(resolve, timeoutMs);
+        navigator.serviceWorker.addEventListener(
+          "controllerchange",
+          () => {
+            clearTimeout(timeout);
+            resolve();
+          },
+          { once: true }
+        );
+      });
+    }
+
+    async function unregisterLegacyProxyWorkers() {
+      if (!("serviceWorker" in navigator) || typeof navigator.serviceWorker.getRegistrations !== "function") {
+        return;
+      }
+
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(
+        registrations.map(async (registration) => {
+          const scriptUrl =
+            registration.active?.scriptURL ||
+            registration.waiting?.scriptURL ||
+            registration.installing?.scriptURL ||
+            "";
+          if (!scriptUrl) return;
+          const registrationScope = registration.scope || "";
+          const isScramjetWorker =
+            scriptUrl.startsWith(`${location.origin}/sw.js`) ||
+            registrationScope.startsWith(`${location.origin}${SCRAMJET_PREFIX}`);
+          if (isScramjetWorker) {
+            await registration.unregister();
+          }
+        })
+      );
+    }
+
+    async function resetScramjetDatabase() {
+      if (!("indexedDB" in window)) return;
+      for (const name of ["$scramjet", "$scramjet-old", SCRAMJET_DB_NAME]) {
+        await new Promise((resolve) => {
+          const request = indexedDB.deleteDatabase(name);
+          request.onsuccess = () => resolve();
+          request.onerror = () => resolve();
+          request.onblocked = () => resolve();
+        });
+      }
+    }
+
+    async function initializeScramjetDatabase() {
+      if (!("indexedDB" in window)) return;
+      await new Promise((resolve, reject) => {
+        const request = indexedDB.open(SCRAMJET_DB_NAME, SCRAMJET_DB_VERSION);
+        request.onupgradeneeded = () => {
+          const db = request.result;
+          for (const store of SCRAMJET_DB_STORES) {
+            if (!db.objectStoreNames.contains(store)) {
+              db.createObjectStore(store);
+            }
+          }
+        };
+        request.onsuccess = () => {
+          request.result.close();
+          resolve();
+        };
+        request.onerror = () => reject(request.error || new Error("Failed to initialize Scramjet database."));
+      });
+    }
+
+    function getScramjetRuntimeStateValue() {
+      return `${PROXY_SW_VERSION}:${PROXY_ASSET_VERSION}`;
+    }
+
+    function shouldRefreshScramjetRuntime() {
+      try {
+        return localStorage.getItem(SCRAMJET_RUNTIME_STATE_KEY) !== getScramjetRuntimeStateValue();
+      } catch {
+        return true;
+      }
+    }
+
+    function markScramjetRuntimeRefreshed() {
+      try {
+        localStorage.setItem(SCRAMJET_RUNTIME_STATE_KEY, getScramjetRuntimeStateValue());
+      } catch {}
+    }
+
+    function getScramjetControlReloadKey() {
+      return `${SCRAMJET_CONTROL_RELOAD_KEY}:${getScramjetRuntimeStateValue()}`;
+    }
+
+    function clearScramjetControlReloadMarker() {
+      try {
+        sessionStorage.removeItem(getScramjetControlReloadKey());
+      } catch {}
+    }
+
+    function markScramjetControlReloaded() {
+      try {
+        sessionStorage.setItem(getScramjetControlReloadKey(), "1");
+      } catch {}
+    }
+
+    function hasScramjetControlReloaded() {
+      try {
+        return sessionStorage.getItem(getScramjetControlReloadKey()) === "1";
+      } catch {
+        return false;
+      }
+    }
+
+    async function registerScramjetServiceWorker() {
+      const candidateUrls = [`/sw.js?v=${PROXY_SW_VERSION}`, "/sw.js"];
+      let lastError = null;
+
+      for (const scriptUrl of candidateUrls) {
+        try {
+          await fetchServiceWorkerScript(scriptUrl);
+          return await navigator.serviceWorker.register(scriptUrl, {
+            scope: "/",
+            updateViaCache: "none"
+          });
+        } catch (error) {
+          lastError = error;
+        }
+      }
+
+      throw lastError || new Error("Failed to register the Scramjet service worker.");
+    }
+
+    async function applyTransport(transportId) {
+      const resolvedId = normalizeTransportId(transportId);
+      const transport = TRANSPORTS[resolvedId];
+      if (!bareMuxConnection) {
+        bareMuxConnection = new window.BareMux.BareMuxConnection(PROXY_BAREMUX_WORKER_URL);
+      }
+      await bareMuxConnection.setTransport(transport.path, transport.args());
+      return setSavedTransportId(resolvedId);
+    }
+
+    async function ensureTransport(preferredTransportId, options = {}) {
+      const { allowFallback = true } = options;
+      const attempts = allowFallback
+        ? getTransportAttemptOrder(preferredTransportId)
+        : [normalizeTransportId(preferredTransportId)];
+      let lastError = null;
+
+      for (const transportId of attempts) {
+        try {
+          return await applyTransport(transportId);
+        } catch (error) {
+          lastError = error;
+        }
+      }
+
+      throw lastError || new Error("Failed to configure proxy transport.");
+    }
+
+    const cloakSelect = document.getElementById("cloakSelect");
+    const applyPresetBtn = document.getElementById("applyPresetBtn");
+    const customTitle = document.getElementById("customTitle");
+    const customFavicon = document.getElementById("customFavicon");
+    const saveCustomBtn = document.getElementById("saveCustomBtn");
+    const resetCloakBtn = document.getElementById("resetCloakBtn");
+    const cloakStatus = document.getElementById("cloakStatus");
+    const themeSelect = document.getElementById("themeSelect");
+    const themeStatus = document.getElementById("themeStatus");
+    const searchEngineSelect = document.getElementById("searchEngineSelect");
+    const searchEngineStatus = document.getElementById("searchEngineStatus");
+    const exportDataBtn = document.getElementById("exportDataBtn");
+    const importDataBtn = document.getElementById("importDataBtn");
+    const importDataInput = document.getElementById("importDataInput");
+    const dataStatus = document.getElementById("dataStatus");
+    const accountAuthBox = document.getElementById("accountAuthBox");
+    const accountManageBox = document.getElementById("accountManageBox");
+    const accountEmail = document.getElementById("accountEmail");
+    const accountPassword = document.getElementById("accountPassword");
+    const accountSignupUsername = document.getElementById("accountSignupUsername");
+    const accountSignupBtn = document.getElementById("accountSignupBtn");
+    const accountLoginBtn = document.getElementById("accountLoginBtn");
+    const accountAuthStatus = document.getElementById("accountAuthStatus");
+    const accountSectionTitle = document.getElementById("accountSectionTitle");
+    const accountSectionSubtitle = document.getElementById("accountSectionSubtitle");
+    const accountIdentity = document.getElementById("accountIdentity");
+    const accountPreviewBanner = document.getElementById("accountPreviewBanner");
+    const accountPreviewPfp = document.getElementById("accountPreviewPfp");
+    const accountPreviewUsername = document.getElementById("accountPreviewUsername");
+    const accountPreviewEmail = document.getElementById("accountPreviewEmail");
+    const accountProfileUsername = document.getElementById("accountProfileUsername");
+    const accountProfilePfp = document.getElementById("accountProfilePfp");
+    const accountProfileBanner = document.getElementById("accountProfileBanner");
+    const accountUploadPfpBtn = document.getElementById("accountUploadPfpBtn");
+    const accountUploadPfpInput = document.getElementById("accountUploadPfpInput");
+    const accountUploadBannerBtn = document.getElementById("accountUploadBannerBtn");
+    const accountUploadBannerInput = document.getElementById("accountUploadBannerInput");
+    const accountSaveProfileBtn = document.getElementById("accountSaveProfileBtn");
+    const accountCloudSaveBtn = document.getElementById("accountCloudSaveBtn");
+    const accountCloudLoadBtn = document.getElementById("accountCloudLoadBtn");
+    const accountLogoutBtn = document.getElementById("accountLogoutBtn");
+    const accountManageStatus = document.getElementById("accountManageStatus");
+    const accountSocialBox = document.getElementById("accountSocialBox");
+    const accountRefreshFriendsBtn = document.getElementById("accountRefreshFriendsBtn");
+    const accountSocialStatus = document.getElementById("accountSocialStatus");
+    const accountFriendsList = document.getElementById("accountFriendsList");
+    const accountIncomingList = document.getElementById("accountIncomingList");
+    const accountOutgoingList = document.getElementById("accountOutgoingList");
+    const adminPanel = document.getElementById("adminPanel");
+    const adminAccessNote = document.getElementById("adminAccessNote");
+    const adminUserQuery = document.getElementById("adminUserQuery");
+    const adminLookupBtn = document.getElementById("adminLookupBtn");
+    const adminLookupStatus = document.getElementById("adminLookupStatus");
+    const adminResult = document.getElementById("adminResult");
+    const adminResultMeta = document.getElementById("adminResultMeta");
+    const adminResetUsername = document.getElementById("adminResetUsername");
+    const adminResetPassword = document.getElementById("adminResetPassword");
+    const adminBadgeSelect = document.getElementById("adminBadgeSelect");
+    const adminBanBtn = document.getElementById("adminBanBtn");
+    const adminUnbanBtn = document.getElementById("adminUnbanBtn");
+    const adminDeleteMessagesBtn = document.getElementById("adminDeleteMessagesBtn");
+    const adminResetUsernameBtn = document.getElementById("adminResetUsernameBtn");
+    const adminResetPasswordBtn = document.getElementById("adminResetPasswordBtn");
+    const adminAddBadgeBtn = document.getElementById("adminAddBadgeBtn");
+    const adminRemoveBadgeBtn = document.getElementById("adminRemoveBadgeBtn");
+    const adminUpdateText = document.getElementById("adminUpdateText");
+    const adminPostUpdateBtn = document.getElementById("adminPostUpdateBtn");
+    const adminActionStatus = document.getElementById("adminActionStatus");
+    const chatMessages = document.getElementById("chatMessages");
+    const chatStatus = document.getElementById("chatStatus");
+    const chatReconnectBtn = document.getElementById("chatReconnectBtn");
+    const chatForm = document.getElementById("chatForm");
+    const chatInput = document.getElementById("chatInput");
+    const chatSendBtn = document.getElementById("chatSendBtn");
+    const BACKUP_FORMAT = "ggzinko-backup";
+    const BACKUP_VERSION = 1;
+    const ACCOUNT_UPLOAD_MAX_BYTES = 2 * 1024 * 1024;
+    const SEARCH_ENGINE_KEY = "proxySearchEngine";
+    let socialState = { friends: [], incoming: [], outgoing: [] };
+    const SEARCH_ENGINES = {
+      duckduckgo: {
+        label: "DuckDuckGo",
+        searchBase: "https://duckduckgo.com/?q=",
+        homeUrl: "https://duckduckgo.com/"
+      },
+      google: {
+        label: "Google",
+        searchBase: "https://www.google.com/search?q=",
+        homeUrl: "https://www.google.com/"
+      },
+      brave: {
+        label: "Brave",
+        searchBase: "https://search.brave.com/search?q=",
+        homeUrl: "https://search.brave.com/"
+      },
+      bing: {
+        label: "Bing",
+        searchBase: "https://www.bing.com/search?q=",
+        homeUrl: "https://www.bing.com/"
+      },
+      startpage: {
+        label: "Startpage",
+        searchBase: "https://www.startpage.com/do/search?query=",
+        homeUrl: "https://www.startpage.com/"
+      }
+    };
+
+    let currentAccountUser = null;
+    let currentAdminTarget = null;
+    let autoCloudSaveTimer = null;
+    let autoCloudSaveInFlight = false;
+    let autoCloudSaveLastAt = 0;
+    let autoCloudSaveLastSnapshot = "";
+    const AUTO_CLOUD_SAVE_INTERVAL_MS = 45000;
+    const AUTO_CLOUD_SAVE_MIN_GAP_MS = 12000;
+
+    function setPanel(panel) {
+      const isHome = panel === "home";
+      const isGames = panel === "games";
+      const isApps = panel === "apps";
+      const isUsers = panel === "users";
+      const isChat = panel === "chat";
+      const isAccount = panel === "account";
+      const isSettings = panel === "settings";
+      const isCredits = panel === "credits";
+      homeCenter.style.display = isHome ? "flex" : "none";
+      gamesSection.style.display = isGames ? "block" : "none";
+      appsSection.style.display = isApps ? "block" : "none";
+      usersSection.style.display = isUsers ? "block" : "none";
+      chatSection.style.display = isChat ? "block" : "none";
+      accountsSection.style.display = isAccount ? "block" : "none";
+      settingsSection.style.display = isSettings ? "block" : "none";
+      creditsSection.style.display = isCredits ? "block" : "none";
+      navHome.classList.toggle("active", isHome);
+      navGames.classList.toggle("active", isGames);
+      navApps.classList.toggle("active", isApps);
+      navUsers.classList.toggle("active", isUsers);
+      navChat.classList.toggle("active", isChat);
+      navAccount.classList.toggle("active", isAccount);
+      navSettings.classList.toggle("active", isSettings);
+      navCredits.classList.toggle("active", isCredits);
+      syncPresence(panel);
+      if (isUsers) {
+        refreshUsersDirectory();
+      }
+      if (isChat) {
+        requestAnimationFrame(() => requestAnimationFrame(scrollChatToBottom));
+      }
+      if (!activeActivityType) {
+        setPlushHidden(isChat);
+      }
+    }
+
+    function setPlushHidden(isHidden) {
+      document.body.classList.toggle("hide-plush", Boolean(isHidden));
+    }
+
+    async function syncPresence(type, label = "") {
+      if (!currentAccountUser) return;
+      try {
+        await accountRequest("/api/account/presence", {
+          method: "POST",
+          body: { type, label }
+        });
+      } catch {}
+    }
+
+    function syncThemeToggle(theme) {
+      if (!themeToggle) return;
+      const isDark = theme === "dark";
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    }
+
+    function getSearchEngine() {
+      const stored = localStorage.getItem(SEARCH_ENGINE_KEY) || "duckduckgo";
+      return SEARCH_ENGINES[stored] ? stored : "duckduckgo";
+    }
+
+    function setSearchEngine(engineId, options = {}) {
+      const { persist = true } = options;
+      const resolved = SEARCH_ENGINES[engineId] ? engineId : "duckduckgo";
+      if (persist) {
+        localStorage.setItem(SEARCH_ENGINE_KEY, resolved);
+      }
+      return resolved;
+    }
+
+    function getSearchEngineConfig() {
+      return SEARCH_ENGINES[getSearchEngine()];
+    }
+
+    function renderSearchEngineUi(engineId) {
+      searchEngineSelect.value = engineId;
+    }
+
+    let activeTheme = window.SiteTheme.setTheme(window.SiteTheme.getTheme(), { persist: false });
+    syncThemeToggle(activeTheme);
+
+    if (themeToggle) {
+      themeToggle.addEventListener("click", () => {
+        const nextTheme = activeTheme === "dark" ? "light" : "dark";
+        activeTheme = window.SiteTheme.setTheme(nextTheme);
+        syncThemeToggle(activeTheme);
+      });
+    }
+
+    const home = document.getElementById("home");
+    if (home) home.style.display = "flex";
+    setPanel("home");
+    setPlushHidden(false);
+
+    homeGamesBtn.addEventListener("click", () => setPanel("games"));
+    homeAppsBtn.addEventListener("click", () => setPanel("apps"));
+    navGames.addEventListener("click", () => setPanel("games"));
+    navApps.addEventListener("click", () => setPanel("apps"));
+    navUsers.addEventListener("click", () => setPanel("users"));
+    navChat.addEventListener("click", () => setPanel("chat"));
+    navAccount.addEventListener("click", () => setPanel("account"));
+    navHome.addEventListener("click", () => setPanel("home"));
+    navSettings.addEventListener("click", () => setPanel("settings"));
+    navCredits.addEventListener("click", () => setPanel("credits"));
+    homeProxyForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      await openProxyUrl(homeProxyInput.value);
+    });
+
+    function normalizeProxyInput(input) {
+      const raw = input.trim();
+      if (!raw) return "";
+      if (/^https?:\/\//i.test(raw)) return raw;
+      if (/^[\w-]+\.[\w.-]+/.test(raw)) return `https://${raw}`;
+      const engine = getSearchEngineConfig();
+      return `${engine.searchBase}${encodeURIComponent(raw)}`;
+    }
+
+    async function ensureScramjetReady() {
+      if (scramjetReadyPromise) return scramjetReadyPromise;
+
+      scramjetReadyPromise = (async () => {
+        try {
+          if (!("serviceWorker" in navigator)) {
+            throw new Error("This browser does not support service workers.");
+          }
+          await loadScript(PROXY_BAREMUX_INDEX_URL);
+          await ensureScramjetRuntimeAssets();
+          await loadScript(SCRAMJET_CONFIG.files.all);
+
+          if (shouldRefreshScramjetRuntime()) {
+            await unregisterLegacyProxyWorkers();
+            await resetScramjetDatabase();
+            markScramjetRuntimeRefreshed();
+          }
+          await initializeScramjetDatabase();
+
+          const registration = await registerScramjetServiceWorker();
+          if (registration.waiting) {
+            registration.waiting.postMessage({ type: "SKIP_WAITING" });
+          }
+          await waitForRegistrationActivation(registration);
+          await waitForServiceWorkerControl();
+
+          if (!navigator.serviceWorker.controller) {
+            clearScramjetControlReloadMarker();
+            throw new Error("Proxy service worker is not controlling this tab yet.");
+          }
+
+          clearScramjetControlReloadMarker();
+
+          const configuredTransportId = await ensureTransport(getSavedTransportId());
+
+          const { ScramjetController } = window.$scramjetLoadController();
+          scramjetController = new ScramjetController(SCRAMJET_CONFIG);
+          await scramjetController.init();
+          const iframe = document.getElementById("proxyFrame");
+          scramjetFrame = scramjetController.createFrame(iframe);
+          currentTransportId = configuredTransportId;
+          scramjetBootstrapAttemptedReset = false;
+        } catch (error) {
+          if (!scramjetBootstrapAttemptedReset) {
+            scramjetBootstrapAttemptedReset = true;
+            await unregisterLegacyProxyWorkers().catch(() => {});
+            await resetScramjetDatabase().catch(() => {});
+            try {
+              localStorage.removeItem(SCRAMJET_RUNTIME_STATE_KEY);
+            } catch {}
+            scramjetReadyPromise = null;
+            return ensureScramjetReady();
+          }
+          throw error;
+        }
+      })().catch(async (error) => {
+        await unregisterLegacyProxyWorkers().catch(() => {});
+        await resetScramjetDatabase().catch(() => {});
+        try {
+          localStorage.removeItem(SCRAMJET_RUNTIME_STATE_KEY);
+        } catch {}
+        scramjetReadyPromise = null;
+        scramjetController = null;
+        scramjetFrame = null;
+        bareMuxConnection = null;
+        currentTransportId = null;
+        scramjetBootstrapAttemptedReset = false;
+        throw error;
+      });
+
+      return scramjetReadyPromise;
+    }
+
+    function buildIndexedGames(gameFiles) {
+      const canonical = Array.isArray(window.games)
+        ? window.games.filter(
+            (file) => typeof file === "string" && file.toLowerCase().endsWith(".html")
+          )
+        : [];
+      const canonicalIndexMap = new Map(canonical.map((file, index) => [file, index]));
+      const extraCoverStart = canonical.length + 7;
+      let extraCoverOffset = 0;
+
+      const localEntries = gameFiles.map((file, index) => {
+        const id = index + 1;
+        const title = file.replace(".html", "").replaceAll("_", " ");
+        const canonicalIndex = canonicalIndexMap.get(file);
+        const coverNumber = typeof canonicalIndex === "number"
+          ? canonicalIndex + 7
+          : extraCoverStart + extraCoverOffset++;
+        return {
+          id,
+          file,
+          cover: `/images/${coverNumber}.png`,
+          title,
+          launchType: "local",
+          normalizedTitle: normalizeText(title),
+          index
+        };
+      });
+
+      const proxyEntries = PROXY_GAME_ENTRIES.map((entry, index) => {
+        const id = localEntries.length + index + 1;
+        const title = String(entry.title || "").trim();
+        const normalizedTitle = String(entry.normalizedTitle || "").trim() || normalizeText(title);
+        const url = String(entry.url || "").trim();
+        const cover = String(entry.cover || "").trim() || "/images/114.png";
+        return {
+          id,
+          file: `proxy:${url}`,
+          cover,
+          title,
+          url,
+          launchType: "proxy",
+          normalizedTitle,
+          index: localEntries.length + index
+        };
+      }).filter((entry) => entry.title && entry.url);
+
+      return localEntries.concat(proxyEntries);
+    }
+
+    function dedupeAndSortGames(gameFiles) {
+      return [...new Set(gameFiles)].sort((a, b) =>
+        a.localeCompare(b, undefined, { sensitivity: "base", numeric: true })
+      );
+    }
+
+    function orderGamesWithCanonical(gameFiles) {
+      const uniqueFiles = [...new Set(gameFiles)].filter(
+        (file) => typeof file === "string" && file.toLowerCase().endsWith(".html")
+      );
+      const canonical = Array.isArray(window.games)
+        ? window.games.filter(
+            (file) => typeof file === "string" && file.toLowerCase().endsWith(".html")
+          )
+        : [];
+
+      if (!canonical.length) {
+        return dedupeAndSortGames(uniqueFiles);
+      }
+
+      const available = new Set(uniqueFiles);
+      const ordered = [];
+
+      canonical.forEach((file) => {
+        if (!available.has(file)) return;
+        ordered.push(file);
+        available.delete(file);
+      });
+
+      const extras = [...available].sort((a, b) =>
+        a.localeCompare(b, undefined, { sensitivity: "base", numeric: true })
+      );
+
+      return ordered.concat(extras);
+    }
+
+    function getFallbackGames() {
+      if (!Array.isArray(window.games)) return [];
+      return orderGamesWithCanonical(
+        window.games.filter((file) => typeof file === "string" && file.toLowerCase().endsWith(".html"))
+      );
+    }
+
+    async function loadGamesFromFolder() {
+      const response = await fetch("g/", { cache: "no-store" });
+      if (!response.ok) {
+        throw new Error(`Failed to load game folder listing (${response.status})`);
+      }
+
+      const html = await response.text();
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      const anchors = Array.from(doc.querySelectorAll("a[href]"));
+      const files = anchors
+        .map((anchor) => {
+          const href = anchor.getAttribute("href");
+          if (!href) return null;
+          const cleanHref = href.split("?")[0].split("#")[0];
+          const decoded = decodeURIComponent(cleanHref);
+          const name = decoded.split("/").pop();
+          return name || null;
+        })
+        .filter((name) => name && name.toLowerCase().endsWith(".html"));
+
+      return orderGamesWithCanonical(files);
+    }
+
+    function renderSkeletonCards(container, count, type = "game") {
+      if (!container) return;
+      container.innerHTML = "";
+      for (let i = 0; i < count; i++) {
+        const card = document.createElement("div");
+        card.className = `skeleton-card ${type === "app" ? "skeleton-card-app" : "skeleton-card-game"}`;
+
+        const media = document.createElement("div");
+        media.className = "skeleton-media";
+        card.appendChild(media);
+
+        const body = document.createElement("div");
+        body.className = "skeleton-body";
+
+        const line1 = document.createElement("div");
+        line1.className = "skeleton-line skeleton-line-title";
+        body.appendChild(line1);
+
+        const line2 = document.createElement("div");
+        line2.className = "skeleton-line skeleton-line-sub";
+        body.appendChild(line2);
+
+        card.appendChild(body);
+        container.appendChild(card);
+      }
+    }
+
+    async function initGames() {
+      const skeletonStart = performance.now();
+      renderSkeletonCards(activitiesList, 12, "game");
+      try {
+        gameFiles = await loadGamesFromFolder();
+      } catch (error) {
+        console.warn("Falling back to static game list:", error);
+        gameFiles = getFallbackGames();
+      }
+
+      const elapsed = performance.now() - skeletonStart;
+      const remaining = MIN_SKELETON_MS - elapsed;
+      if (remaining > 0) {
+        await new Promise((resolve) => setTimeout(resolve, remaining));
+      }
+
+      indexedGames = buildIndexedGames(gameFiles);
+      gameById = new Map(indexedGames.map((entry) => [entry.id, entry]));
+      gameIdByFile = new Map(indexedGames.map((entry) => [entry.file, entry.id]));
+      displayGames();
+      renderRecentGames();
+    }
+
+    function normalizeText(value) {
+      return value
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function isSubsequence(needle, haystack) {
+      let i = 0;
+      for (let j = 0; j < haystack.length && i < needle.length; j++) {
+        if (needle[i] === haystack[j]) i++;
+      }
+      return i === needle.length;
+    }
+
+    function levenshteinDistance(a, b) {
+      if (a === b) return 0;
+      if (!a.length) return b.length;
+      if (!b.length) return a.length;
+
+      const prev = new Array(b.length + 1);
+      const curr = new Array(b.length + 1);
+
+      for (let j = 0; j <= b.length; j++) prev[j] = j;
+
+      for (let i = 1; i <= a.length; i++) {
+        curr[0] = i;
+        for (let j = 1; j <= b.length; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          curr[j] = Math.min(
+            prev[j] + 1,
+            curr[j - 1] + 1,
+            prev[j - 1] + cost
+          );
+        }
+        for (let j = 0; j <= b.length; j++) prev[j] = curr[j];
+      }
+
+      return prev[b.length];
+    }
+
+    function scoreMatch(normalizedTitle, query) {
+      if (!query) return 1000;
+
+      if (normalizedTitle === query) return 950;
+      if (normalizedTitle.startsWith(query)) return 900;
+      if (normalizedTitle.includes(query)) return 820;
+
+      const titleWords = normalizedTitle.split(" ");
+      const queryWords = query.split(" ").filter(Boolean);
+
+      if (!queryWords.length) return 0;
+
+      let score = 0;
+      let matchedWords = 0;
+
+      for (const qWord of queryWords) {
+        let bestWordScore = 0;
+
+        for (const tWord of titleWords) {
+          if (!tWord) continue;
+
+          if (tWord === qWord) {
+            bestWordScore = Math.max(bestWordScore, 140);
+            continue;
+          }
+
+          if (tWord.startsWith(qWord) || tWord.includes(qWord)) {
+            bestWordScore = Math.max(bestWordScore, 115);
+            continue;
+          }
+
+          if (qWord.length >= 3 && isSubsequence(qWord, tWord)) {
+            bestWordScore = Math.max(bestWordScore, 92);
+          }
+
+          const distance = levenshteinDistance(qWord, tWord);
+          const allowed = qWord.length <= 4 ? 1 : 2;
+          if (distance <= allowed) {
+            bestWordScore = Math.max(bestWordScore, 100 - distance * 16);
+          }
+        }
+
+        if (bestWordScore > 0) matchedWords++;
+        score += bestWordScore;
+      }
+
+      const coverageBonus = Math.round((matchedWords / queryWords.length) * 120);
+      return score + coverageBonus;
+    }
+
+    function getMatchingGames(filter = "") {
+      const query = normalizeText(filter);
+
+      if (!query) {
+        return indexedGames.slice().sort((a, b) => a.index - b.index);
+      }
+
+      const matches = indexedGames
+        .map((entry) => ({
+          ...entry,
+          score: scoreMatch(entry.normalizedTitle, query)
+        }))
+        .filter((entry) => entry.score >= 130)
+        .sort((a, b) => {
+          if (b.score !== a.score) return b.score - a.score;
+          return a.index - b.index;
+        });
+
+      return matches;
+    }
+
+    function getBadgeForGame(file) {
+      const now = Date.now();
+      const updatedAt = GAME_UPDATED_AT[file];
+      if (typeof updatedAt === "string") {
+        const updatedTs = Date.parse(updatedAt);
+        if (Number.isFinite(updatedTs)) {
+          const age = now - updatedTs;
+          if (age >= 0 && age <= UPDATED_BADGE_DAYS * 86400000) {
+            return { label: "updated", kind: "updated" };
+          }
+        }
+      }
+
+      return null;
+    }
+
+    function getStoredRecentGames() {
+      try {
+        const raw = localStorage.getItem(RECENT_KEY) || localStorage.getItem(LEGACY_RECENT_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        if (!Array.isArray(parsed)) return [];
+        return parsed
+          .map((item) => {
+            if (typeof item === "number" && gameById.has(item)) return item;
+            if (typeof item === "string") {
+              const mappedId = gameIdByFile.get(item);
+              return typeof mappedId === "number" ? mappedId : null;
+            }
+            return null;
+          })
+          .filter((id) => typeof id === "number" && gameById.has(id));
+      } catch {
+        return [];
+      }
+    }
+
+    function saveRecentGames(recentGameIds) {
+      localStorage.setItem(RECENT_KEY, JSON.stringify(recentGameIds.slice(0, RECENT_LIMIT)));
+    }
+
+    function addRecentGame(gameId) {
+      const recentGameIds = getStoredRecentGames().filter((item) => item !== gameId);
+      recentGameIds.unshift(gameId);
+      saveRecentGames(recentGameIds);
+      renderRecentGames();
+    }
+
+    function renderRecentGames() {
+      const recentGames = getStoredRecentGames();
+      recentList.innerHTML = "";
+
+      if (!recentGames.length) {
+        recentBar.style.display = "none";
+        return;
+      }
+
+      recentBar.style.display = "block";
+
+      recentGames.forEach((gameId) => {
+        const entry = gameById.get(gameId);
+        if (!entry) return;
+        const button = document.createElement("button");
+        button.className = "recent-pill";
+        button.type = "button";
+        button.textContent = entry.title;
+        button.addEventListener("click", () => openGameById(gameId));
+        recentList.appendChild(button);
+      });
+    }
+
+    function displayGames(filter = "") {
+      activitiesList.innerHTML = "";
+
+      getMatchingGames(filter).forEach((entry) => {
+        const card = document.createElement("div");
+        card.className = "game-card";
+        const badge = getBadgeForGame(entry.file);
+
+        card.innerHTML = `
+            <img class="game-cover" src="${entry.cover}" alt="" loading="lazy" onerror="this.style.display='none'" />
+            <div class="game-info">
+              <h3>${entry.title}</h3>
+              <p>click to launch</p>
+            </div>
+            ${badge ? `<span class="game-badge game-badge-${badge.kind}">${badge.label}</span>` : ""}
+          `;
+
+        card.onclick = () => openGameById(entry.id);
+
+        activitiesList.appendChild(card);
+      });
+    }
+
+    function renderApps() {
+      appsList.innerHTML = "";
+
+      function buildAppIconCandidates(app) {
+        const base = String(app.name || "").trim();
+        const explicitImage = String(app.image || "").trim();
+        const hasExtension = (value) => /\.[a-z0-9]{2,5}$/i.test(value);
+        const addCandidate = (list, path) => {
+          if (!path || list.includes(path)) return;
+          list.push(path);
+        };
+        const aliases = {
+          movies: ["movieorca", "movie-orca", "watch", "watch-spencerdevs"],
+          ai: ["chatgpt", "chat-gpt", "toolbaz", "gpt"],
+          roblox: ["nowgg", "now-gg"]
+        };
+        const aliasList = aliases[base.toLowerCase()] || [];
+        const normalizedDash = base.toLowerCase().replace(/\s+/g, "-");
+        const normalizedUnderscore = base.toLowerCase().replace(/\s+/g, "_");
+        const normalizedPlain = base.toLowerCase().replace(/\s+/g, "");
+        const bases = [
+          ...new Set([
+            explicitImage,
+            base,
+            explicitImage.toLowerCase(),
+            base.toLowerCase(),
+            normalizedDash,
+            normalizedUnderscore,
+            normalizedPlain,
+            ...aliasList
+          ])
+        ];
+        const exts = [".png", ".webp", ".jpg", ".jpeg", ".svg"];
+        const candidates = [];
+
+        if (explicitImage) {
+          const explicitPath = explicitImage.startsWith("/images/")
+            ? explicitImage
+            : `/images/${encodeURIComponent(explicitImage)}`;
+
+          if (hasExtension(explicitImage)) {
+            addCandidate(candidates, explicitPath);
+            addCandidate(candidates, explicitPath.toLowerCase());
+          } else {
+            for (const ext of exts) {
+              addCandidate(candidates, `${explicitPath}${ext}`);
+            }
+          }
+        }
+
+        for (const b of bases) {
+          if (!b) continue;
+          for (const ext of exts) {
+            addCandidate(candidates, `/images/${encodeURIComponent(b)}${ext}`);
+          }
+        }
+      return candidates;
+    }
+
+    QUICK_APPS.forEach((app) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "app-card";
+
+        const cover = document.createElement("img");
+        cover.className = "app-card-cover";
+        cover.alt = "";
+        cover.loading = "lazy";
+        const candidates = buildAppIconCandidates(app);
+        let candidateIndex = 0;
+        if (candidates.length) {
+          cover.src = candidates[candidateIndex];
+        }
+        cover.addEventListener("error", () => {
+          candidateIndex += 1;
+          if (candidateIndex < candidates.length) {
+            cover.src = candidates[candidateIndex];
+            return;
+          }
+          cover.style.display = "none";
+        });
+
+        const body = document.createElement("span");
+        body.className = "app-card-body";
+
+        const name = document.createElement("span");
+        name.className = "app-card-name";
+        name.textContent = app.name;
+
+        const meta = document.createElement("span");
+        meta.className = "app-card-meta";
+        meta.textContent = "open in proxy";
+
+        body.appendChild(name);
+        body.appendChild(meta);
+        button.appendChild(cover);
+        button.appendChild(body);
+
+        button.addEventListener("click", () => {
+          openProxyUrl(app.url);
+        });
+        appsList.appendChild(button);
+      });
+    }
+
+    function renderHomeFastLaunch() {
+      if (!homeFastLaunch) return;
+      homeFastLaunch.innerHTML = "";
+
+      HOME_FAST_LAUNCH.forEach((item) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "home-fast-launch-btn";
+        button.setAttribute("aria-label", `Open ${item.name}`);
+        button.title = item.name;
+        button.innerHTML = `<img src="/images/${item.image}" alt="" loading="lazy" />`;
+        button.addEventListener("click", () => {
+          openProxyUrl(item.url);
+        });
+        homeFastLaunch.appendChild(button);
+      });
+    }
+
+    renderSkeletonCards(appsList, 8, "app");
+    initGames();
+    setTimeout(() => {
+      renderApps();
+    }, MIN_SKELETON_MS);
+    renderHomeFastLaunch();
+
+    searchInput.addEventListener("input", () => {
+      displayGames(searchInput.value);
+    });
+
+    clearRecentBtn.addEventListener("click", () => {
+      localStorage.removeItem(RECENT_KEY);
+      localStorage.removeItem(LEGACY_RECENT_KEY);
+      renderRecentGames();
+    });
+
+    function setStatus(text) {
+      cloakStatus.textContent = text;
+    }
+
+    function setThemeStatus(text) {
+      themeStatus.textContent = text;
+    }
+
+    function setSearchEngineStatus(text) {
+      searchEngineStatus.textContent = text;
+    }
+
+    function setDataStatus(text) {
+      dataStatus.textContent = text;
+    }
+
+    function setAccountAuthStatus(text) {
+      if (accountAuthStatus) accountAuthStatus.textContent = text;
+    }
+
+    function setAccountManageStatus(text) {
+      if (accountManageStatus) accountManageStatus.textContent = text;
+    }
+
+    function stopAutoCloudSave() {
+      if (autoCloudSaveTimer !== null) {
+        clearInterval(autoCloudSaveTimer);
+        autoCloudSaveTimer = null;
+      }
+    }
+
+    function startAutoCloudSave() {
+      stopAutoCloudSave();
+      autoCloudSaveTimer = window.setInterval(() => {
+        triggerAutoCloudSave({ reason: "interval" });
+      }, AUTO_CLOUD_SAVE_INTERVAL_MS);
+    }
+
+    function beaconAutoCloudSave() {
+      if (!currentAccountUser) return;
+      try {
+        const payload = JSON.stringify({ localStorage: getAllLocalStorageData() });
+        const changed = payload !== autoCloudSaveLastSnapshot;
+        if (!changed) return;
+        const blob = new Blob([payload], { type: "application/json" });
+        const sent = navigator.sendBeacon("/api/account/save", blob);
+        if (sent) {
+          autoCloudSaveLastSnapshot = payload;
+          autoCloudSaveLastAt = Date.now();
+        }
+      } catch {}
+    }
+
+    async function triggerAutoCloudSave(options = {}) {
+      const {
+        force = false,
+        showStatus = false,
+        reason = "auto"
+      } = options;
+
+      if (!currentAccountUser) return null;
+      if (autoCloudSaveInFlight) return null;
+
+      const now = Date.now();
+      if (!force && now - autoCloudSaveLastAt < AUTO_CLOUD_SAVE_MIN_GAP_MS) {
+        return null;
+      }
+
+      const snapshot = JSON.stringify({ localStorage: getAllLocalStorageData() });
+      if (!force && snapshot === autoCloudSaveLastSnapshot) {
+        return null;
+      }
+
+      autoCloudSaveInFlight = true;
+      try {
+        const payload = await accountRequest("/api/account/save", {
+          method: "POST",
+          body: JSON.parse(snapshot)
+        });
+        autoCloudSaveLastSnapshot = snapshot;
+        autoCloudSaveLastAt = Date.now();
+        if (showStatus) {
+          setAccountManageStatus(
+            payload.updatedAt
+              ? `Cloud save updated: ${new Date(payload.updatedAt).toLocaleString()}`
+              : "Cloud save updated."
+          );
+        } else if (reason === "manual") {
+          setAccountManageStatus("Cloud save updated.");
+        }
+        return payload;
+      } catch (error) {
+        if (showStatus) {
+          setAccountManageStatus(error.message || "Cloud save failed.");
+        }
+        return null;
+      } finally {
+        autoCloudSaveInFlight = false;
+      }
+    }
+
+    function buildAccountPfpPlaceholder(label = "U") {
+      const safeLabel = String(label || "U")
+        .trim()
+        .slice(0, 1)
+        .toUpperCase();
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="#1f2937"/><text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" font-size="54" font-family="Arial, sans-serif" fill="#f9a8d4">${safeLabel || "U"}</text></svg>`;
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
+
+    const ACCOUNT_BANNER_PLACEHOLDER =
+      "data:image/svg+xml;charset=utf-8," +
+      encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0%" stop-color="#0b2538"/><stop offset="100%" stop-color="#1f2937"/></linearGradient></defs><rect width="1200" height="300" fill="url(#g)"/></svg>`
+      );
+
+    function renderAccountPreview() {
+      const username = (accountProfileUsername.value || currentAccountUser?.username || "user").trim() || "user";
+      const handle = `@${username.toLowerCase().replace(/[^a-z0-9_]+/g, "_").replace(/^_+|_+$/g, "") || "user"}`;
+      const pfpUrl = (accountProfilePfp.value || "").trim();
+      const bannerUrl = (accountProfileBanner.value || "").trim();
+
+      accountPreviewUsername.textContent = username;
+      accountPreviewEmail.textContent = handle;
+      accountPreviewPfp.src = pfpUrl || buildAccountPfpPlaceholder(username);
+      accountPreviewBanner.src = bannerUrl || ACCOUNT_BANNER_PLACEHOLDER;
+    }
+
+    async function accountRequest(url, options = {}) {
+      const response = await fetch(url, {
+        method: options.method || "GET",
+        headers: {
+          "Content-Type": "application/json",
+          ...(options.headers || {})
+        },
+        body: options.body ? JSON.stringify(options.body) : undefined,
+        credentials: "same-origin"
+      });
+      const rawText = await response.text();
+      let payload = {};
+      if (rawText) {
+        try {
+          payload = JSON.parse(rawText);
+        } catch {
+          payload = {};
+        }
+      }
+      if (!response.ok) {
+        throw new Error(payload.error || `${response.status} ${response.statusText}` || "Request failed.");
+      }
+      return payload;
+    }
+
+    function setAdminLookupStatus(text) {
+      if (adminLookupStatus) adminLookupStatus.textContent = text;
+    }
+
+    function setAdminActionStatus(text) {
+      if (adminActionStatus) adminActionStatus.textContent = text;
+    }
+
+    function clearAdminTarget() {
+      currentAdminTarget = null;
+      if (adminResult) adminResult.style.display = "none";
+      if (adminResultMeta) adminResultMeta.textContent = "";
+      if (adminResetUsername) adminResetUsername.value = "";
+      if (adminResetPassword) adminResetPassword.value = "";
+    }
+
+    function renderAdminTarget(user) {
+      currentAdminTarget = user || null;
+      if (!user) {
+        clearAdminTarget();
+        return;
+      }
+
+      if (adminResult) adminResult.style.display = "block";
+      if (adminResultMeta) {
+        const badges = Array.isArray(user.badges) && user.badges.length ? user.badges.join(", ") : "none";
+        adminResultMeta.textContent =
+          `#${user.id} ${user.username} | ${user.email} | ${user.banned ? "banned" : "active"} | badges: ${badges}`;
+      }
+      if (adminResetUsername) adminResetUsername.value = user.username || "";
+      if (adminResetPassword) adminResetPassword.value = "";
+    }
+
+    async function adminRequest(url, options = {}) {
+      return accountRequest(url, options);
+    }
+
+    const USER_BADGE_META = {
+      owner: { label: "owner", icon: "/images/badges/owner.svg" },
+      verified: { label: "verified", icon: "/images/badges/verified.svg" },
+      friend: { label: "friend", icon: "/images/badges/friend.svg" },
+      heart: { label: "heart", icon: "/images/badges/heart.svg" }
+    };
+
+    function renderUserBadgeIcons(badges = []) {
+      return badges
+        .map((badge) => USER_BADGE_META[String(badge || "").toLowerCase()])
+        .filter(Boolean)
+        .map(
+          (badge) =>
+            `<img class="users-badge" src="${badge.icon}" alt="${badge.label}" title="${badge.label}" />`
+        )
+        .join("");
+    }
+
+    function formatPresenceLabel(presence) {
+      const type = String(presence?.type || "").trim().toLowerCase();
+      if (!type) return "offline";
+      if (type === "home") return "home";
+      if (type === "games") return "in activities";
+      if (type === "apps") return "in apps";
+      if (type === "users") return "browsing users";
+      if (type === "chat") return "in chat";
+      if (type === "account") return "editing profile";
+      if (type === "settings") return "in settings";
+      if (type === "credits") return "viewing credits";
+      if (type === "proxy") return "using proxy";
+      if (type === "game") return "playing";
+      return type;
+    }
+
+    function getSocialEntryType(userId) {
+      const normalizedId = String(userId || "");
+      if (!normalizedId) return "";
+      if (socialState.friends.some((entry) => String(entry?.id || "") === normalizedId)) return "friend";
+      if (socialState.incoming.some((entry) => String(entry?.id || "") === normalizedId)) return "incoming";
+      if (socialState.outgoing.some((entry) => String(entry?.id || "") === normalizedId)) return "outgoing";
+      return "";
+    }
+
+    function setAccountSocialStatus(text) {
+      if (accountSocialStatus) accountSocialStatus.textContent = text || "";
+    }
+
+    function createSocialUserRow(user, actions = []) {
+      const item = document.createElement("article");
+      item.className = "account-social-item";
+      item.innerHTML = `
+        <div class="account-social-main">
+          <img class="account-social-avatar" src="${escapeHtml(user?.pfp || buildAccountPfpPlaceholder(user?.username || "U"))}" alt="" />
+          <div class="account-social-body">
+            <strong>${escapeHtml(user?.username || "user")}</strong>
+            <span>#${escapeHtml(user?.id || "")}</span>
+          </div>
+        </div>
+      `;
+      const avatar = item.querySelector(".account-social-avatar");
+      avatar?.addEventListener("error", () => {
+        avatar.src = buildAccountPfpPlaceholder(user?.username || "U");
+      });
+      if (actions.length) {
+        const bar = document.createElement("div");
+        bar.className = "account-social-actions";
+        actions.forEach((action) => {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = `cloak-btn ${action.kind === "primary" ? "cloak-btn-primary" : "cloak-btn-muted"}`;
+          button.textContent = action.label;
+          button.addEventListener("click", action.onClick);
+          bar.appendChild(button);
+        });
+        item.appendChild(bar);
+      }
+      return item;
+    }
+
+    function renderSocialList(container, users, buildActions, emptyText) {
+      if (!container) return;
+      container.innerHTML = "";
+      if (!Array.isArray(users) || users.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "account-social-empty";
+        empty.textContent = emptyText;
+        container.appendChild(empty);
+        return;
+      }
+      users.forEach((user) => {
+        container.appendChild(createSocialUserRow(user, buildActions(user)));
+      });
+    }
+
+    function renderAccountSocialUi() {
+      if (!accountSocialBox) return;
+      const signedIn = Boolean(currentAccountUser);
+      accountSocialBox.style.display = signedIn ? "block" : "none";
+      if (!signedIn) {
+        setAccountSocialStatus("sign in to manage friends.");
+        return;
+      }
+      if (!accountSocialStatus?.textContent || /sign in to manage friends/i.test(accountSocialStatus.textContent)) {
+        setAccountSocialStatus("manage your friends here.");
+      }
+
+      renderSocialList(
+        accountFriendsList,
+        socialState.friends,
+        (user) => [
+          {
+            label: "remove",
+            kind: "muted",
+            onClick: () => removeFriend(user.id)
+          }
+        ],
+        "no friends yet."
+      );
+      renderSocialList(
+        accountIncomingList,
+        socialState.incoming,
+        (user) => [
+          {
+            label: "accept",
+            kind: "primary",
+            onClick: () => respondToFriendRequest(user.id, "accept")
+          },
+          {
+            label: "decline",
+            kind: "muted",
+            onClick: () => respondToFriendRequest(user.id, "decline")
+          }
+        ],
+        "no incoming requests."
+      );
+      renderSocialList(
+        accountOutgoingList,
+        socialState.outgoing,
+        (user) => [
+          {
+            label: "cancel",
+            kind: "muted",
+            onClick: () => removeFriend(user.id)
+          }
+        ],
+        "no outgoing requests."
+      );
+    }
+
+    async function refreshSocialState(options = {}) {
+      const { silent = false } = options;
+      if (!currentAccountUser) {
+        socialState = { friends: [], incoming: [], outgoing: [] };
+        renderAccountSocialUi();
+        return;
+      }
+      if (!silent) setAccountSocialStatus("loading friends...");
+      try {
+        const payload = await accountRequest("/api/account/friends");
+        socialState = {
+          friends: Array.isArray(payload?.friends) ? payload.friends : [],
+          incoming: Array.isArray(payload?.incoming) ? payload.incoming : [],
+          outgoing: Array.isArray(payload?.outgoing) ? payload.outgoing : []
+        };
+        renderAccountSocialUi();
+        if (!silent) {
+          const total = socialState.friends.length + socialState.incoming.length + socialState.outgoing.length;
+          setAccountSocialStatus(`loaded ${total} social item${total === 1 ? "" : "s"}.`);
+        }
+        if (usersSection.style.display !== "none") {
+          refreshUsersDirectory(usersSearchInput?.value || "");
+        }
+      } catch (error) {
+        socialState = { friends: [], incoming: [], outgoing: [] };
+        renderAccountSocialUi();
+        setAccountSocialStatus(error.message || "failed to load friends.");
+      }
+    }
+
+    async function sendFriendRequest(targetId) {
+      try {
+        setAccountSocialStatus("sending request...");
+        await accountRequest("/api/account/friends/request", {
+          method: "POST",
+          body: { targetId }
+        });
+        setAccountSocialStatus("friend request sent.");
+        await refreshSocialState({ silent: true });
+      } catch (error) {
+        setAccountSocialStatus(error.message || "failed to send request.");
+      }
+    }
+
+    async function respondToFriendRequest(fromUserId, action) {
+      try {
+        setAccountSocialStatus(action === "accept" ? "accepting request..." : "declining request...");
+        await accountRequest("/api/account/friends/respond", {
+          method: "POST",
+          body: { fromUserId, action }
+        });
+        setAccountSocialStatus(action === "accept" ? "friend request accepted." : "friend request declined.");
+        await refreshSocialState({ silent: true });
+      } catch (error) {
+        setAccountSocialStatus(error.message || "failed to update request.");
+      }
+    }
+
+    async function removeFriend(targetId) {
+      try {
+        setAccountSocialStatus("updating friendship...");
+        await accountRequest("/api/account/friends/remove", {
+          method: "POST",
+          body: { targetId }
+        });
+        setAccountSocialStatus("friend list updated.");
+        await refreshSocialState({ silent: true });
+      } catch (error) {
+        setAccountSocialStatus(error.message || "failed to update friendship.");
+      }
+    }
+
+    function createUsersCard(user) {
+      const card = document.createElement("article");
+      card.className = "users-card";
+      const socialType = getSocialEntryType(user?.id);
+      card.innerHTML = `
+        <img class="users-card-avatar" src="${escapeHtml(user.pfp || buildAccountPfpPlaceholder(user.username || "U"))}" alt="" />
+        <div class="users-card-body">
+          <div class="users-card-head">
+            <strong>${escapeHtml(user.username || "user")}</strong>
+            <span class="users-card-id">#${escapeHtml(user.id || "")}</span>
+          </div>
+          <div class="users-card-meta">
+            <span class="users-presence">${escapeHtml(formatPresenceLabel(user.presence))}</span>
+            ${user.isSelf ? `<span class="users-chip">you</span>` : ""}
+            ${user.isFriend ? `<span class="users-chip">friend</span>` : ""}
+            ${!user.isFriend && socialType === "incoming" ? `<span class="users-chip">requested you</span>` : ""}
+            ${!user.isFriend && socialType === "outgoing" ? `<span class="users-chip">pending</span>` : ""}
+          </div>
+          <div class="users-card-badges">${renderUserBadgeIcons(user.badges || [])}</div>
+        </div>
+      `;
+      const avatar = card.querySelector(".users-card-avatar");
+      avatar?.addEventListener("error", () => {
+        avatar.src = buildAccountPfpPlaceholder(user.username || "U");
+      });
+      if (!user?.isSelf && currentAccountUser) {
+        const actions = document.createElement("div");
+        actions.className = "users-card-actions";
+        if (user.isFriend) {
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.className = "cloak-btn cloak-btn-muted";
+          removeBtn.textContent = "remove";
+          removeBtn.addEventListener("click", () => removeFriend(user.id));
+          actions.appendChild(removeBtn);
+        } else if (socialType === "incoming") {
+          const acceptBtn = document.createElement("button");
+          acceptBtn.type = "button";
+          acceptBtn.className = "cloak-btn cloak-btn-primary";
+          acceptBtn.textContent = "accept";
+          acceptBtn.addEventListener("click", () => respondToFriendRequest(user.id, "accept"));
+          actions.appendChild(acceptBtn);
+
+          const declineBtn = document.createElement("button");
+          declineBtn.type = "button";
+          declineBtn.className = "cloak-btn cloak-btn-muted";
+          declineBtn.textContent = "decline";
+          declineBtn.addEventListener("click", () => respondToFriendRequest(user.id, "decline"));
+          actions.appendChild(declineBtn);
+        } else if (socialType === "outgoing") {
+          const cancelBtn = document.createElement("button");
+          cancelBtn.type = "button";
+          cancelBtn.className = "cloak-btn cloak-btn-muted";
+          cancelBtn.textContent = "cancel";
+          cancelBtn.addEventListener("click", () => removeFriend(user.id));
+          actions.appendChild(cancelBtn);
+        } else {
+          const addBtn = document.createElement("button");
+          addBtn.type = "button";
+          addBtn.className = "cloak-btn cloak-btn-primary";
+          addBtn.textContent = "add friend";
+          addBtn.addEventListener("click", () => sendFriendRequest(user.id));
+          actions.appendChild(addBtn);
+        }
+        card.querySelector(".users-card-body")?.appendChild(actions);
+      }
+      return card;
+    }
+
+    function renderUsersDirectory(users) {
+      if (!usersList) return;
+      usersList.innerHTML = "";
+      if (!Array.isArray(users) || users.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "users-empty";
+        empty.textContent = "no users found.";
+        usersList.appendChild(empty);
+        return;
+      }
+      users.forEach((user) => {
+        usersList.appendChild(createUsersCard(user));
+      });
+    }
+
+    function isClientAdminUser(user) {
+      if (!user) return false;
+      const normalizedUsername = String(user.username || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]/g, "");
+      const normalizedEmail = String(user.email || "").trim().toLowerCase();
+      const userId = String(user.id || "");
+      return Boolean(
+        user.isAdmin ||
+        normalizedUsername === "zinko" ||
+        normalizedUsername === "larpko" ||
+        normalizedEmail === "zinko@catsy.org" ||
+        userId === "0" ||
+        userId === "1"
+      );
+    }
+
+    async function refreshUsersDirectory(query = usersSearchInput?.value || "") {
+      if (!usersList || !usersStatus) return;
+      if (!currentAccountUser) {
+        usersStatus.textContent = "sign in to browse users.";
+        usersList.innerHTML = "";
+        usersDirectoryLoaded = false;
+        return;
+      }
+      try {
+        usersStatus.textContent = "loading users...";
+        const payload = await accountRequest(`/api/account/users?q=${encodeURIComponent(query.trim())}`);
+        const users = Array.isArray(payload.users) ? payload.users : [];
+        renderUsersDirectory(users);
+        usersStatus.textContent = `${users.length} user${users.length === 1 ? "" : "s"} shown.`;
+        usersDirectoryLoaded = true;
+      } catch (error) {
+        usersStatus.textContent = error.message || "failed to load users.";
+        usersList.innerHTML = "";
+      }
+    }
+
+    function renderAccountUi(user) {
+      currentAccountUser = user || null;
+      const signedIn = Boolean(currentAccountUser);
+      accountAuthBox.style.display = signedIn ? "none" : "block";
+      accountManageBox.style.display = signedIn ? "block" : "none";
+      const isAdmin = isClientAdminUser(currentAccountUser);
+      if (adminPanel) adminPanel.style.display = isAdmin ? "block" : "none";
+      if (adminAccessNote) {
+        adminAccessNote.textContent = isAdmin
+          ? "admin tools are enabled for this account."
+          : "admin tools are hidden on non-admin accounts.";
+      }
+      syncChatComposerState();
+      if (signedIn) {
+        accountSectionTitle.textContent = "your account";
+        accountSectionSubtitle.textContent = "Manage your profile and synced save data.";
+      } else {
+        accountSectionTitle.textContent = "account";
+        accountSectionSubtitle.textContent = "Create an account to sync your save data and profile.";
+      }
+
+      if (!signedIn) {
+        stopAutoCloudSave();
+        autoCloudSaveLastSnapshot = "";
+        autoCloudSaveLastAt = 0;
+        usersDirectoryLoaded = false;
+        if (usersStatus) usersStatus.textContent = "sign in to browse users.";
+        if (usersList) usersList.innerHTML = "";
+        clearAdminTarget();
+        setAdminLookupStatus("");
+        setAdminActionStatus("");
+        accountIdentity.textContent = "";
+        accountProfileUsername.value = "";
+        accountProfilePfp.value = "";
+        accountProfileBanner.value = "";
+        socialState = { friends: [], incoming: [], outgoing: [] };
+        renderAccountPreview();
+        renderAccountSocialUi();
+        return;
+      }
+
+      startAutoCloudSave();
+      if (!usersDirectoryLoaded && usersSection.style.display !== "none") {
+        refreshUsersDirectory();
+      }
+      const handle = `@${String(currentAccountUser.username || "user")
+        .toLowerCase()
+        .replace(/[^a-z0-9_]+/g, "_")
+        .replace(/^_+|_+$/g, "") || "user"}`;
+      accountIdentity.textContent = `${currentAccountUser.username} (${handle})`;
+      accountProfileUsername.value = currentAccountUser.username || "";
+      accountProfilePfp.value = currentAccountUser.pfp || "";
+      accountProfileBanner.value = currentAccountUser.banner || "";
+      renderAccountPreview();
+      renderAccountSocialUi();
+      refreshSocialState({ silent: true });
+    }
+
+    async function refreshAccountState() {
+      try {
+        const result = await accountRequest("/api/account/me");
+        renderAccountUi(result.authenticated ? result.user : null);
+      } catch {
+        renderAccountUi(null);
+      }
+    }
+
+    let chatEventSource = null;
+    let chatReconnectTimer = null;
+    let chatReconnectAttempts = 0;
+    let chatManualClose = false;
+    let chatWatchdogTimer = null;
+    let chatLastActivityAt = 0;
+    const renderedChatIds = new Set();
+
+    function escapeHtml(value) {
+      return String(value || "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function setChatStatus(text) {
+      chatStatus.textContent = text || "";
+    }
+
+    function setChatReconnectVisible(isVisible) {
+      if (!chatReconnectBtn) return;
+      chatReconnectBtn.hidden = !isVisible;
+    }
+
+    function clearChatReconnectTimer() {
+      if (chatReconnectTimer !== null) {
+        clearTimeout(chatReconnectTimer);
+        chatReconnectTimer = null;
+      }
+    }
+
+    function markChatActivity() {
+      chatLastActivityAt = Date.now();
+    }
+
+    function scheduleChatReconnect() {
+      if (chatManualClose) return;
+      if (chatReconnectTimer !== null) return;
+      const delay = Math.min(12000, 1000 * 2 ** Math.min(chatReconnectAttempts, 4));
+      chatReconnectAttempts += 1;
+      setChatStatus(`Reconnecting... (${Math.round(delay / 1000)}s)`);
+      setChatReconnectVisible(true);
+      chatReconnectTimer = window.setTimeout(() => {
+        chatReconnectTimer = null;
+        openChatStream();
+      }, delay);
+    }
+
+    function scrollChatToBottom() {
+      if (!chatMessages) return;
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function formatChatTime(iso) {
+      try {
+        return new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+      } catch {
+        return "";
+      }
+    }
+
+    function chatAvatarSrc(message) {
+      return String(message?.pfp || "").trim() || buildAccountPfpPlaceholder(message?.username || "U");
+    }
+
+    function createChatMessageNode(message) {
+      const item = document.createElement("article");
+      item.className = "chat-message";
+      item.dataset.id = message.id;
+      item.innerHTML = `
+        <img class="chat-message-avatar" src="${escapeHtml(chatAvatarSrc(message))}" alt="" />
+        <div class="chat-message-body">
+          <div class="chat-message-meta">
+            <strong>${escapeHtml(message.username || "user")}</strong>
+            <span>${escapeHtml(formatChatTime(message.createdAt))}</span>
+          </div>
+          <p>${escapeHtml(message.text || "")}</p>
+        </div>
+      `;
+      const avatar = item.querySelector(".chat-message-avatar");
+      avatar?.addEventListener("error", () => {
+        avatar.src = buildAccountPfpPlaceholder(message?.username || "U");
+      });
+      return item;
+    }
+
+    function renderChatList(messages, mode = "replace") {
+      const safeMessages = Array.isArray(messages) ? messages : [];
+      if (mode === "replace") {
+        chatMessages.innerHTML = "";
+        renderedChatIds.clear();
+      }
+      for (const message of safeMessages) {
+        if (!message?.id || renderedChatIds.has(message.id)) continue;
+        renderedChatIds.add(message.id);
+        chatMessages.appendChild(createChatMessageNode(message));
+      }
+      scrollChatToBottom();
+    }
+
+    async function fetchChatHistory() {
+      try {
+        const payload = await accountRequest("/api/chat/messages");
+        renderChatList(payload.messages || [], "replace");
+        markChatActivity();
+        setChatStatus(chatEventSource ? "Connected to #general." : "Chat loaded.");
+        if (chatEventSource) setChatReconnectVisible(false);
+      } catch (error) {
+        setChatStatus(error.message || "Failed to load chat.");
+        setChatReconnectVisible(true);
+      }
+    }
+
+    function closeChatStream(options = {}) {
+      const { manual = true } = options;
+      chatManualClose = manual;
+      clearChatReconnectTimer();
+      if (!chatEventSource) return;
+      chatEventSource.close();
+      chatEventSource = null;
+    }
+
+    function openChatStream() {
+      closeChatStream({ manual: false });
+      chatManualClose = false;
+      markChatActivity();
+      try {
+        const stream = new EventSource("/api/chat/stream");
+        stream.addEventListener("open", () => {
+          clearChatReconnectTimer();
+          chatReconnectAttempts = 0;
+          markChatActivity();
+          setChatStatus("Connected to #general.");
+          setChatReconnectVisible(false);
+        });
+        stream.addEventListener("init", (event) => {
+          markChatActivity();
+          const payload = JSON.parse(event.data || "{}");
+          renderChatList(payload.messages || [], "replace");
+          setChatStatus("Connected to #general.");
+          setChatReconnectVisible(false);
+        });
+        stream.addEventListener("message", (event) => {
+          markChatActivity();
+          const payload = JSON.parse(event.data || "{}");
+          renderChatList([payload], "append");
+        });
+        stream.addEventListener("ping", () => {
+          markChatActivity();
+        });
+        stream.addEventListener("error", () => {
+          if (chatManualClose) return;
+          try {
+            stream.close();
+          } catch {}
+          chatEventSource = null;
+          setChatReconnectVisible(true);
+          scheduleChatReconnect();
+        });
+        chatEventSource = stream;
+      } catch {
+        setChatReconnectVisible(true);
+        scheduleChatReconnect();
+      }
+    }
+
+    async function forceChatReconnect(reason = "Reconnecting...", options = {}) {
+      const { reloadHistory = true } = options;
+      setChatStatus(reason);
+      setChatReconnectVisible(true);
+      closeChatStream({ manual: false });
+      if (reloadHistory) {
+        await fetchChatHistory();
+      }
+      openChatStream();
+    }
+
+    function ensureChatWatchdog() {
+      if (chatWatchdogTimer !== null) return;
+      chatWatchdogTimer = window.setInterval(() => {
+        if (chatManualClose) return;
+        if (!chatEventSource) return;
+        const idleFor = Date.now() - chatLastActivityAt;
+        if (idleFor > 45000) {
+          forceChatReconnect("Connection stalled. Re-syncing...", { reloadHistory: true });
+        }
+      }, 10000);
+    }
+
+    function syncChatComposerState() {
+      const signedIn = Boolean(currentAccountUser);
+      chatInput.disabled = !signedIn;
+      chatSendBtn.disabled = !signedIn;
+      chatInput.placeholder = signedIn ? "Message #general..." : "Sign in to send a message...";
+    }
+
+    function renderThemeUi(theme) {
+      themeSelect.value = theme;
+    }
+
+    function getAllLocalStorageData() {
+      const data = {};
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (!key) continue;
+        data[key] = localStorage.getItem(key);
+      }
+      return data;
+    }
+
+    function createBackupPayload() {
+      return {
+        format: BACKUP_FORMAT,
+        version: BACKUP_VERSION,
+        createdAt: new Date().toISOString(),
+        origin: window.location.origin,
+        localStorage: getAllLocalStorageData()
+      };
+    }
+
+    function downloadBackup() {
+      const payload = createBackupPayload();
+      const serialized = JSON.stringify(payload, null, 2);
+      const blob = new Blob([serialized], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const stamp = new Date().toISOString().replaceAll(":", "-");
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `ggzinko-backup-${stamp}.json`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      setDataStatus("Export complete. Keep that backup file safe.");
+    }
+
+    function readStorageFromImport(parsed) {
+      if (!parsed || typeof parsed !== "object") {
+        throw new Error("Invalid file format.");
+      }
+
+      const candidate =
+        parsed.format === BACKUP_FORMAT && typeof parsed.localStorage === "object"
+          ? parsed.localStorage
+          : parsed;
+
+      if (!candidate || typeof candidate !== "object" || Array.isArray(candidate)) {
+        throw new Error("No storage data found in file.");
+      }
+
+      const entries = Object.entries(candidate);
+      for (const [key, value] of entries) {
+        if (typeof key !== "string" || (value !== null && typeof value !== "string")) {
+          throw new Error("Backup contains unsupported values.");
+        }
+      }
+
+      return candidate;
+    }
+
+    function applyImportedStorage(storageData) {
+      localStorage.clear();
+      for (const [key, value] of Object.entries(storageData)) {
+        if (value === null) {
+          localStorage.removeItem(key);
+        } else {
+          localStorage.setItem(key, value);
+        }
+      }
+    }
+
+    async function importBackupFile(file) {
+      const raw = await file.text();
+      const parsed = JSON.parse(raw);
+      const storageData = readStorageFromImport(parsed);
+      applyImportedStorage(storageData);
+    }
+
+    function renderPresets() {
+      const active = window.TabCloak.getActive().id;
+      cloakSelect.innerHTML = "";
+      const groups = {
+        General: ["none", "custom"],
+        Google: [
+          "google-classroom",
+          "google-classroom-stream",
+          "google-docs",
+          "google-drive",
+          "google-sheets",
+          "google-slides",
+          "google-forms",
+          "google-calendar",
+          "google-meet",
+          "google-keep",
+          "gmail"
+        ],
+        Microsoft: [
+          "microsoft-365",
+          "outlook",
+          "word-online",
+          "excel-online",
+          "powerpoint-online",
+          "onedrive"
+        ],
+        School: [
+          "canvas",
+          "schoology",
+          "schoology-courses",
+          "khan-academy",
+          "clever",
+          "quizlet",
+          "kahoot",
+          "edpuzzle",
+          "desmos",
+          "geogebra"
+        ],
+        Other: ["wikipedia", "wikipedia-math", "notion", "news"]
+      };
+
+      const cloakById = new Map(window.TabCloak.cloaks.map((cloak) => [cloak.id, cloak]));
+      const used = new Set();
+
+      function appendOption(container, cloak) {
+        const option = document.createElement("option");
+        option.value = cloak.id;
+        option.textContent = cloak.title
+          ? `${cloak.label} - ${cloak.title}`
+          : `${cloak.label} - use custom fields below`;
+        option.selected = active === cloak.id;
+        container.appendChild(option);
+      }
+
+      Object.entries(groups).forEach(([groupLabel, ids]) => {
+        const group = document.createElement("optgroup");
+        group.label = groupLabel;
+        let added = 0;
+        ids.forEach((id) => {
+          const cloak = cloakById.get(id);
+          if (!cloak) return;
+          appendOption(group, cloak);
+          used.add(id);
+          added += 1;
+        });
+        if (added > 0) {
+          cloakSelect.appendChild(group);
+        }
+      });
+
+      const leftovers = window.TabCloak.cloaks.filter((cloak) => !used.has(cloak.id));
+      if (leftovers.length) {
+        const group = document.createElement("optgroup");
+        group.label = "Other";
+        leftovers.forEach((cloak) => appendOption(group, cloak));
+        cloakSelect.appendChild(group);
+      }
+    }
+
+    function loadCustom() {
+      try {
+        const raw = localStorage.getItem(window.TabCloak.CUSTOM_KEY);
+        const parsed = raw ? JSON.parse(raw) : { title: "", favicon: "" };
+        customTitle.value = typeof parsed.title === "string" ? parsed.title : "";
+        customFavicon.value = typeof parsed.favicon === "string" ? parsed.favicon : "";
+      } catch {
+        customTitle.value = "";
+        customFavicon.value = "";
+      }
+    }
+
+    saveCustomBtn.addEventListener("click", () => {
+      window.TabCloak.saveCustom({
+        title: customTitle.value,
+        favicon: customFavicon.value
+      });
+      setStatus("Applied: Custom cloak");
+      renderPresets();
+    });
+
+    applyPresetBtn.addEventListener("click", () => {
+      const cloakId = cloakSelect.value;
+      const cloak = window.TabCloak.getPresetById(cloakId);
+      window.TabCloak.savePreset(cloakId);
+      setStatus(`Applied: ${cloak.label}`);
+      renderPresets();
+    });
+
+    resetCloakBtn.addEventListener("click", () => {
+      window.TabCloak.reset();
+      setStatus("Reset to default tab");
+      renderPresets();
+    });
+
+    themeSelect.addEventListener("change", () => {
+      const appliedTheme = window.SiteTheme.setTheme(themeSelect.value);
+      renderThemeUi(appliedTheme);
+      setThemeStatus(`Theme applied: ${themeSelect.options[themeSelect.selectedIndex].text}`);
+    });
+
+    searchEngineSelect.addEventListener("change", () => {
+      const engineId = setSearchEngine(searchEngineSelect.value);
+      renderSearchEngineUi(engineId);
+      setSearchEngineStatus(`Search engine set: ${SEARCH_ENGINES[engineId].label}`);
+    });
+
+    exportDataBtn.addEventListener("click", () => {
+      try {
+        downloadBackup();
+      } catch (error) {
+        setDataStatus("Export failed. Try again.");
+        console.error(error);
+      }
+    });
+
+    importDataBtn.addEventListener("click", () => {
+      importDataInput.click();
+    });
+
+    importDataInput.addEventListener("change", async () => {
+      const file = importDataInput.files && importDataInput.files[0];
+      if (!file) return;
+
+      const shouldImport = window.confirm(
+        "Importing will replace current saved site data on this browser. Continue?"
+      );
+
+      if (!shouldImport) {
+        importDataInput.value = "";
+        return;
+      }
+
+      try {
+        await importBackupFile(file);
+        setDataStatus("Import complete. Reloading...");
+        setTimeout(() => {
+          window.location.reload();
+        }, 350);
+      } catch (error) {
+        setDataStatus("Import failed. Use a valid backup JSON file.");
+        console.error(error);
+      } finally {
+        importDataInput.value = "";
+      }
+    });
+
+    accountSignupBtn.addEventListener("click", async () => {
+      const email = accountEmail.value.trim();
+      const password = accountPassword.value;
+      const username = accountSignupUsername.value.trim();
+      if (!email || !password) {
+        setAccountAuthStatus("Enter email and password.");
+        return;
+      }
+      try {
+        const result = await accountRequest("/api/account/signup", {
+          method: "POST",
+          body: { email, password, username }
+        });
+        renderAccountUi(result.user || null);
+        accountPassword.value = "";
+        setAccountAuthStatus("");
+        setAccountManageStatus("Account created.");
+      } catch (error) {
+        setAccountAuthStatus(error.message);
+      }
+    });
+
+    accountLoginBtn.addEventListener("click", async () => {
+      const email = accountEmail.value.trim();
+      const password = accountPassword.value;
+      if (!email || !password) {
+        setAccountAuthStatus("Enter email and password.");
+        return;
+      }
+      try {
+        const result = await accountRequest("/api/account/login", {
+          method: "POST",
+          body: { email, password }
+        });
+        renderAccountUi(result.user || null);
+        accountPassword.value = "";
+        setAccountAuthStatus("");
+        setAccountManageStatus("Logged in.");
+      } catch (error) {
+        setAccountAuthStatus(error.message);
+      }
+    });
+
+    accountSaveProfileBtn.addEventListener("click", async () => {
+      if (!currentAccountUser) return;
+      try {
+        const result = await accountRequest("/api/account/profile", {
+          method: "PATCH",
+          body: {
+            username: accountProfileUsername.value,
+            pfp: accountProfilePfp.value,
+            banner: accountProfileBanner.value
+          }
+        });
+        renderAccountUi(result.user || currentAccountUser);
+        setAccountManageStatus("Profile updated.");
+      } catch (error) {
+        setAccountManageStatus(error.message);
+      }
+    });
+
+    function readFileAsDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result || ""));
+        reader.onerror = () => reject(new Error("Failed to read file."));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function uploadAccountImage(kind, file) {
+      if (!currentAccountUser) {
+        setAccountManageStatus("Sign in first.");
+        return;
+      }
+      if (!file) return;
+      if (file.size > ACCOUNT_UPLOAD_MAX_BYTES) {
+        setAccountManageStatus("Image is too large (max 2MB).");
+        return;
+      }
+
+      try {
+        setAccountManageStatus(`Uploading ${kind}...`);
+        const dataUrl = await readFileAsDataUrl(file);
+        const result = await accountRequest("/api/account/upload", {
+          method: "POST",
+          body: { kind, dataUrl }
+        });
+        renderAccountUi(result.user || currentAccountUser);
+        setAccountManageStatus(`${kind === "pfp" ? "Profile picture" : "Banner"} uploaded.`);
+      } catch (error) {
+        setAccountManageStatus(error.message || "Upload failed.");
+      }
+    }
+
+    accountUploadPfpBtn.addEventListener("click", () => accountUploadPfpInput.click());
+    accountUploadBannerBtn.addEventListener("click", () => accountUploadBannerInput.click());
+    accountUploadPfpInput.addEventListener("change", async () => {
+      const file = accountUploadPfpInput.files?.[0];
+      await uploadAccountImage("pfp", file);
+      accountUploadPfpInput.value = "";
+    });
+    accountUploadBannerInput.addEventListener("change", async () => {
+      const file = accountUploadBannerInput.files?.[0];
+      await uploadAccountImage("banner", file);
+      accountUploadBannerInput.value = "";
+    });
+
+    accountProfileUsername.addEventListener("input", renderAccountPreview);
+    accountProfilePfp.addEventListener("input", renderAccountPreview);
+    accountProfileBanner.addEventListener("input", renderAccountPreview);
+    accountPreviewPfp.addEventListener("error", () => {
+      const username = accountProfileUsername.value || currentAccountUser?.username || "user";
+      accountPreviewPfp.src = buildAccountPfpPlaceholder(username);
+    });
+    accountPreviewBanner.addEventListener("error", () => {
+      accountPreviewBanner.src = ACCOUNT_BANNER_PLACEHOLDER;
+    });
+
+    accountCloudSaveBtn.addEventListener("click", async () => {
+      if (!currentAccountUser) return;
+      await triggerAutoCloudSave({ force: true, showStatus: true, reason: "manual" });
+    });
+
+    accountCloudLoadBtn.addEventListener("click", async () => {
+      if (!currentAccountUser) return;
+      const shouldLoad = window.confirm(
+        "Load cloud save now? This will replace local site data on this browser."
+      );
+      if (!shouldLoad) return;
+
+      try {
+        const payload = await accountRequest("/api/account/save");
+        applyImportedStorage(payload.localStorage || {});
+        setAccountManageStatus("Cloud save loaded. Reloading...");
+        setTimeout(() => window.location.reload(), 350);
+      } catch (error) {
+        setAccountManageStatus(error.message);
+      }
+    });
+
+    accountLogoutBtn.addEventListener("click", async () => {
+      try {
+        await accountRequest("/api/account/logout", { method: "POST" });
+        renderAccountUi(null);
+        setAccountAuthStatus("Logged out.");
+        setAccountManageStatus("");
+      } catch (error) {
+        setAccountManageStatus(error.message);
+      }
+    });
+
+    accountRefreshFriendsBtn?.addEventListener("click", async () => {
+      await refreshSocialState();
+    });
+
+    adminLookupBtn?.addEventListener("click", async () => {
+      const query = adminUserQuery?.value.trim() || "";
+      if (!query) {
+        setAdminLookupStatus("Enter a username, email, or id.");
+        return;
+      }
+      try {
+        setAdminLookupStatus("Looking up user...");
+        const payload = await adminRequest(`/api/admin/user?q=${encodeURIComponent(query)}`);
+        renderAdminTarget(payload.user || null);
+        setAdminLookupStatus(payload.user ? "User loaded." : "User not found.");
+        setAdminActionStatus("");
+      } catch (error) {
+        clearAdminTarget();
+        setAdminLookupStatus(error.message || "Lookup failed.");
+      }
+    });
+
+    adminUserQuery?.addEventListener("keydown", async (event) => {
+      if (event.key !== "Enter") return;
+      event.preventDefault();
+      await adminLookupBtn.click();
+    });
+
+    async function runAdminTargetAction(url, body, successMessage) {
+      if (!currentAdminTarget) {
+        setAdminActionStatus("Load a user first.");
+        return;
+      }
+      try {
+        const payload = await adminRequest(url, {
+          method: "POST",
+          body
+        });
+        if (payload.user) {
+          renderAdminTarget(payload.user);
+        }
+        setAdminActionStatus(successMessage);
+      } catch (error) {
+        setAdminActionStatus(error.message || "Admin action failed.");
+      }
+    }
+
+    adminBanBtn?.addEventListener("click", async () => {
+      await runAdminTargetAction("/api/admin/ban", { query: String(currentAdminTarget?.id || "") }, "User banned.");
+    });
+
+    adminUnbanBtn?.addEventListener("click", async () => {
+      await runAdminTargetAction("/api/admin/unban", { query: String(currentAdminTarget?.id || "") }, "User unbanned.");
+    });
+
+    adminDeleteMessagesBtn?.addEventListener("click", async () => {
+      await runAdminTargetAction(
+        "/api/admin/chat/delete-user-messages",
+        { query: String(currentAdminTarget?.id || "") },
+        "User chat messages deleted."
+      );
+    });
+
+    adminResetUsernameBtn?.addEventListener("click", async () => {
+      await runAdminTargetAction(
+        "/api/admin/reset-username",
+        {
+          query: String(currentAdminTarget?.id || ""),
+          username: adminResetUsername?.value || ""
+        },
+        "Username reset."
+      );
+    });
+
+    adminResetPasswordBtn?.addEventListener("click", async () => {
+      const password = adminResetPassword?.value || "";
+      if (password.length < 6) {
+        setAdminActionStatus("Password must be at least 6 characters.");
+        return;
+      }
+      await runAdminTargetAction(
+        "/api/admin/reset-password",
+        {
+          query: String(currentAdminTarget?.id || ""),
+          password
+        },
+        "Password reset."
+      );
+      if (adminResetPassword) adminResetPassword.value = "";
+    });
+
+    adminAddBadgeBtn?.addEventListener("click", async () => {
+      await runAdminTargetAction(
+        "/api/admin/badges",
+        {
+          query: String(currentAdminTarget?.id || ""),
+          badge: adminBadgeSelect?.value || "",
+          mode: "add"
+        },
+        "Badge added."
+      );
+    });
+
+    adminRemoveBadgeBtn?.addEventListener("click", async () => {
+      await runAdminTargetAction(
+        "/api/admin/badges",
+        {
+          query: String(currentAdminTarget?.id || ""),
+          badge: adminBadgeSelect?.value || "",
+          mode: "remove"
+        },
+        "Badge removed."
+      );
+    });
+
+    adminPostUpdateBtn?.addEventListener("click", async () => {
+      const text = adminUpdateText?.value.trim() || "";
+      if (!text) {
+        setAdminActionStatus("Write an update first.");
+        return;
+      }
+      try {
+        await adminRequest("/api/admin/chat/update", {
+          method: "POST",
+          body: { text }
+        });
+        if (adminUpdateText) adminUpdateText.value = "";
+        setAdminActionStatus("Site update posted.");
+      } catch (error) {
+        setAdminActionStatus(error.message || "Failed to post update.");
+      }
+    });
+
+    chatForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!currentAccountUser) {
+        setChatStatus("Sign in to chat.");
+        return;
+      }
+      const text = chatInput.value.trim();
+      if (!text) return;
+      try {
+        await accountRequest("/api/chat/send", {
+          method: "POST",
+          body: { text }
+        });
+        chatInput.value = "";
+        setChatStatus("");
+      } catch (error) {
+        setChatStatus(error.message || "Message failed.");
+      }
+    });
+
+    chatReconnectBtn.addEventListener("click", async () => {
+      chatReconnectAttempts = 0;
+      await forceChatReconnect("Reconnecting...", { reloadHistory: true });
+    });
+
+    usersSearchInput?.addEventListener("input", () => {
+      if (usersSearchDebounce !== null) {
+        clearTimeout(usersSearchDebounce);
+      }
+      usersSearchDebounce = window.setTimeout(() => {
+        usersSearchDebounce = null;
+        refreshUsersDirectory();
+      }, 180);
+    });
+
+    window.addEventListener("online", () => {
+      if (!chatEventSource) {
+        chatReconnectAttempts = 0;
+        openChatStream();
+      }
+      triggerAutoCloudSave({ force: false, showStatus: false, reason: "online" });
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && !chatEventSource) {
+        openChatStream();
+      }
+      if (document.visibilityState === "hidden") {
+        beaconAutoCloudSave();
+      }
+    });
+
+    renderThemeUi(window.SiteTheme.setTheme(window.SiteTheme.getTheme(), { persist: false }));
+    renderSearchEngineUi(setSearchEngine(getSearchEngine(), { persist: false }));
+    refreshAccountState();
+    syncChatComposerState();
+    fetchChatHistory();
+    openChatStream();
+    ensureChatWatchdog();
+    window.addEventListener("pagehide", beaconAutoCloudSave);
+    window.addEventListener("beforeunload", () => {
+      closeChatStream({ manual: true });
+      beaconAutoCloudSave();
+    });
+    loadCustom();
+    renderPresets();
+
+    function showActivityFrame(type) {
+      const gameFrame = document.getElementById("gameFrame");
+      const proxyFrame = document.getElementById("proxyFrame");
+      const proxyToolbar = document.getElementById("proxyToolbar");
+      const activityTitle = document.getElementById("activityTitle");
+      gameFrame.style.display = type === "game" ? "block" : "none";
+      proxyFrame.style.display = type === "proxy" ? "block" : "none";
+      proxyToolbar.style.display = type === "proxy" ? "flex" : "none";
+      activityTitle.style.display = type === "proxy" ? "none" : "block";
+      if (type !== "proxy") {
+        setProxyLoading(false);
+      }
+      if (type === "proxy") {
+        startProxyLocationSync();
+      } else {
+        stopProxyLocationSync();
+      }
+      activeActivityType = type;
+      setPlushHidden(type === "proxy" || type === "game");
+    }
+
+    function setProxyLoading(isLoading, text = "loading proxy page...", host = "") {
+      const overlay = document.getElementById("proxyLoadingOverlay");
+      const label = document.getElementById("proxyLoadingText");
+      const stage = document.getElementById("proxyLoadingStage");
+      const hostLabel = document.getElementById("proxyLoadingHost");
+      if (!overlay || !label || !stage || !hostLabel) return;
+
+      label.textContent = text;
+      stage.textContent = isLoading ? "initializing tunnel" : "";
+      hostLabel.textContent = host ? host : "";
+      overlay.style.display = isLoading ? "flex" : "none";
+
+      if (proxyLoadingFallbackTimer !== null) {
+        clearTimeout(proxyLoadingFallbackTimer);
+        proxyLoadingFallbackTimer = null;
+      }
+
+      if (isLoading) {
+        proxyLoadingFallbackTimer = window.setTimeout(() => {
+          if (activeActivityType === "proxy") {
+            overlay.style.display = "none";
+          }
+          proxyLoadingFallbackTimer = null;
+        }, 10000);
+      }
+    }
+
+    function waitForProxyFrameLoad(timeoutMs = 9000) {
+      const iframe = document.getElementById("proxyFrame");
+      return new Promise((resolve) => {
+        let settled = false;
+        const finish = (loaded) => {
+          if (settled) return;
+          settled = true;
+          iframe.removeEventListener("load", onLoad);
+          clearTimeout(timer);
+          resolve(loaded);
+        };
+        const onLoad = () => finish(true);
+        const timer = window.setTimeout(() => finish(false), timeoutMs);
+        iframe.addEventListener("load", onLoad, { once: true });
+      });
+    }
+
+    function getProxyFrameDocument() {
+      try {
+        const iframe = document.getElementById("proxyFrame");
+        return iframe?.contentDocument || iframe?.contentWindow?.document || null;
+      } catch {
+        return null;
+      }
+    }
+
+    function getProxyDocumentFailure(doc) {
+      if (!doc) return "";
+      const contentType = String(doc.contentType || "").toLowerCase();
+      const title = String(doc.title || "").trim();
+      const bodyText = String(doc.body?.textContent || "").trim();
+      const bodyHtml = String(doc.body?.innerHTML || "").trim();
+      const textSample = bodyText.slice(0, 300).toLowerCase();
+      const htmlSample = bodyHtml.slice(0, 300).toLowerCase();
+
+      if (
+        contentType.includes("text/plain") &&
+        (textSample.startsWith("<!doctype html") || textSample.startsWith("<html") || textSample.includes("<head>"))
+      ) {
+        return "Proxy returned raw HTML as plain text.";
+      }
+
+      if (
+        title === "Proxy Error" ||
+        textSample.includes("the proxied page failed to load in this tab") ||
+        htmlSample.includes("<h1>proxy error</h1>")
+      ) {
+        return "Proxy runtime returned an error page.";
+      }
+
+      return "";
+    }
+
+    function resetProxyRuntimeSession() {
+      stopProxyLocationSync();
+      const iframe = document.getElementById("proxyFrame");
+      try {
+        iframe.src = "about:blank";
+      } catch {
+      }
+      scramjetReadyPromise = null;
+      scramjetController = null;
+      scramjetFrame = null;
+      bareMuxConnection = null;
+      currentTransportId = null;
+      scramjetBootstrapAttemptedReset = false;
+      proxyLastSyncedUrl = "";
+    }
+
+    function openGameById(gameId) {
+      const entry = gameById.get(gameId);
+      if (!entry) return;
+      addRecentGame(gameId);
+      if (entry.launchType === "proxy" && entry.url) {
+        openProxyUrl(entry.url);
+        return;
+      }
+      document.getElementById("home").style.display = "none";
+
+      document.getElementById("activitiesPage").style.display = "block";
+      showActivityFrame("game");
+
+      document.getElementById("activityTitle").innerText = entry.title;
+      const gameFrame = document.getElementById("gameFrame");
+      const proxyFrame = document.getElementById("proxyFrame");
+      gameFrame.onload = () => applyIframeScrollbarTheme(gameFrame);
+      gameFrame.src = "g/" + encodeURIComponent(entry.file);
+      proxyFrame.src = "about:blank";
+    }
+
+    async function openProxyUrl(rawInput) {
+      const url = normalizeProxyInput(rawInput);
+      if (!url) return;
+      const targetUrl = new URL(url);
+
+      if (targetUrl.hostname === location.hostname) {
+        alert("Use the proxy for external sites only. Enter a different domain.");
+        return;
+      }
+
+      document.getElementById("home").style.display = "none";
+      document.getElementById("activitiesPage").style.display = "block";
+      showActivityFrame("proxy");
+      document.getElementById("activityTitle").innerText = targetUrl.hostname;
+      document.getElementById("gameFrame").src = "";
+      setProxyLoading(true, "opening site in proxy...", targetUrl.hostname);
+
+      try {
+        await navigateProxy(url, { pushHistory: true });
+      } catch (error) {
+        setProxyLoading(false);
+        document.getElementById("home").style.display = "flex";
+        document.getElementById("activitiesPage").style.display = "none";
+        activeActivityType = null;
+        setPlushHidden(false);
+          console.error("Proxy failed to start:", error);
+      }
+    }
+
+    async function navigateProxy(url, options = {}) {
+      const { pushHistory = false } = options;
+      const normalized = normalizeProxyInput(url);
+      if (!normalized) return;
+      let host = "";
+      try {
+        host = new URL(normalized).hostname;
+      } catch {}
+      setProxyLoading(true, "loading proxy page...", host);
+
+      const preferredTransportId = getSavedTransportId();
+      const attempts = getTransportAttemptOrder(preferredTransportId);
+      let lastError = null;
+
+      for (let index = 0; index < attempts.length; index++) {
+        const transportId = attempts[index];
+        try {
+          if (index > 0) {
+            setProxyLoading(true, `retrying with ${transportId} transport...`, host);
+            resetProxyRuntimeSession();
+          }
+
+          await ensureScramjetReady(transportId);
+          if (currentTransportId !== transportId) {
+            currentTransportId = await ensureTransport(transportId, { allowFallback: false });
+          }
+
+          const iframe = document.getElementById("proxyFrame");
+          if (!scramjetFrame) {
+            scramjetFrame = scramjetController.createFrame(iframe);
+          }
+
+          const loadWait = waitForProxyFrameLoad(index > 0 ? 12000 : 9000);
+          await scramjetFrame.go(normalized);
+          const loaded = await loadWait;
+          if (!loaded) {
+            throw new Error(`Proxy timed out using ${transportId}.`);
+          }
+          const proxyDoc = getProxyFrameDocument();
+          const proxyFailure = getProxyDocumentFailure(proxyDoc);
+          if (proxyFailure) {
+            throw new Error(`${proxyFailure} (${transportId})`);
+          }
+          lastError = null;
+          break;
+        } catch (error) {
+          lastError = error;
+          console.error(`Proxy transport ${transportId} failed:`, error);
+        }
+      }
+
+      if (lastError) {
+        resetProxyRuntimeSession();
+        throw lastError;
+      }
+
+      const parsed = new URL(normalized);
+      document.getElementById("activityTitle").innerText = parsed.hostname;
+      document.getElementById("proxyUrlBar").value = normalized;
+      proxyLastSyncedUrl = normalized;
+
+      if (pushHistory) {
+        proxyHistory = proxyHistory.slice(0, proxyHistoryIndex + 1);
+        proxyHistory.push(normalized);
+        proxyHistoryIndex = proxyHistory.length - 1;
+      }
+
+      updateProxyToolbarState();
+      if (activeActivityType === "proxy") {
+        setProxyLoading(false);
+      }
+    }
+
+    function resolveProxyLocationCandidate() {
+      const iframe = document.getElementById("proxyFrame");
+      const candidates = [];
+
+      try {
+        const frameHref = iframe?.contentWindow?.location?.href;
+        if (typeof frameHref === "string" && frameHref) {
+          candidates.push(frameHref);
+        }
+      } catch {
+      }
+
+      if (scramjetFrame && typeof scramjetFrame === "object") {
+        const directKeys = ["url", "href", "currentUrl", "currentURL", "src"];
+        for (const key of directKeys) {
+          const value = scramjetFrame[key];
+          if (typeof value === "string" && value) {
+            candidates.push(value);
+          }
+        }
+        if (scramjetFrame.location && typeof scramjetFrame.location.href === "string") {
+          candidates.push(scramjetFrame.location.href);
+        }
+      }
+
+      for (const candidate of candidates) {
+        if (!candidate || candidate === "about:blank") continue;
+        try {
+          const parsed = new URL(candidate, location.href);
+          if (parsed.hostname === location.hostname) {
+            const sources = [parsed.pathname, parsed.search, parsed.hash, parsed.href];
+            for (const source of sources) {
+              if (!source) continue;
+              let decoded = source;
+              try {
+                decoded = decodeURIComponent(source);
+              } catch {
+                decoded = source;
+              }
+              const match = decoded.match(/https?:\/\/[^\s"'<>]+/i);
+              if (match && match[0]) {
+                return match[0];
+              }
+            }
+          }
+          if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+            return parsed.href;
+          }
+        } catch {
+        }
+      }
+
+      return "";
+    }
+
+    function syncProxyLocationUi() {
+      if (activeActivityType !== "proxy") return;
+      const resolved = resolveProxyLocationCandidate();
+      if (!resolved) return;
+
+      const overlay = document.getElementById("proxyLoadingOverlay");
+      const isOverlayVisible = overlay && overlay.style.display !== "none";
+      if (resolved === proxyLastSyncedUrl) {
+        if (isOverlayVisible) {
+          setProxyLoading(false);
+        }
+        return;
+      }
+
+      proxyLastSyncedUrl = resolved;
+      document.getElementById("proxyUrlBar").value = resolved;
+
+      try {
+        document.getElementById("activityTitle").innerText = new URL(resolved).hostname;
+      } catch {
+      }
+
+      if (proxyHistoryIndex >= 0) {
+        proxyHistory[proxyHistoryIndex] = resolved;
+      }
+      setProxyLoading(false);
+    }
+
+    function startProxyLocationSync() {
+      if (proxyLocationSyncTimer !== null) return;
+      const iframe = document.getElementById("proxyFrame");
+      iframe.addEventListener("load", syncProxyLocationUi);
+      proxyLocationSyncTimer = window.setInterval(syncProxyLocationUi, 120);
+      syncProxyLocationUi();
+    }
+
+    function stopProxyLocationSync() {
+      if (proxyLocationSyncTimer !== null) {
+        window.clearInterval(proxyLocationSyncTimer);
+        proxyLocationSyncTimer = null;
+      }
+      const iframe = document.getElementById("proxyFrame");
+      iframe.removeEventListener("load", syncProxyLocationUi);
+    }
+
+    function updateProxyToolbarState() {
+      const backBtn = document.getElementById("proxyBackBtn");
+      const forwardBtn = document.getElementById("proxyForwardBtn");
+      const refreshBtn = document.getElementById("proxyRefreshBtn");
+      const stopBtn = document.getElementById("proxyStopBtn");
+
+      backBtn.disabled = proxyHistoryIndex <= 0;
+      forwardBtn.disabled = proxyHistoryIndex >= proxyHistory.length - 1 || proxyHistoryIndex < 0;
+      refreshBtn.disabled = proxyHistoryIndex < 0;
+      stopBtn.disabled = proxyHistoryIndex < 0;
+    }
+
+    async function proxyBackNav() {
+      if (proxyHistoryIndex <= 0) return;
+      proxyHistoryIndex -= 1;
+      try {
+        await navigateProxy(proxyHistory[proxyHistoryIndex], { pushHistory: false });
+      } catch (error) {
+        console.error("Proxy back failed:", error);
+      }
+    }
+
+    async function proxyForwardNav() {
+      if (proxyHistoryIndex >= proxyHistory.length - 1) return;
+      proxyHistoryIndex += 1;
+      try {
+        await navigateProxy(proxyHistory[proxyHistoryIndex], { pushHistory: false });
+      } catch (error) {
+        console.error("Proxy forward failed:", error);
+      }
+    }
+
+    async function proxyRefreshNav() {
+      if (proxyHistoryIndex < 0) return;
+      try {
+        await navigateProxy(proxyHistory[proxyHistoryIndex], { pushHistory: false });
+      } catch (error) {
+        console.error("Proxy refresh failed:", error);
+      }
+    }
+
+    function proxyStopNav() {
+      const iframe = document.getElementById("proxyFrame");
+      try {
+        iframe.contentWindow?.stop?.();
+      } catch (error) {
+        console.error("Proxy stop failed:", error);
+      }
+    }
+
+    async function proxyHomeNav() {
+      await openProxyUrl(getSearchEngineConfig().homeUrl);
+    }
+
+    async function proxyGoFromBar() {
+      const input = document.getElementById("proxyUrlBar");
+      await openProxyUrl(input.value);
+    }
+
+    function getCurrentProxyUrl() {
+      if (proxyHistoryIndex >= 0 && proxyHistory[proxyHistoryIndex]) {
+        return proxyHistory[proxyHistoryIndex];
+      }
+      return document.getElementById("proxyUrlBar").value.trim();
+    }
+
+    async function proxyCopyCurrent() {
+      const current = getCurrentProxyUrl();
+      if (!current) return;
+      try {
+        await navigator.clipboard.writeText(current);
+      } catch (error) {
+        console.error("Copy URL failed:", error);
+      }
+    }
+
+    function proxyOpenExternal() {
+      const current = getCurrentProxyUrl();
+      if (!current) return;
+      window.open(current, "_blank", "noopener");
+    }
+
+    function applyIframeScrollbarTheme(iframe) {
+      try {
+        const doc = iframe.contentDocument;
+        if (!doc || !doc.head) return;
+
+        const rootStyles = getComputedStyle(document.body);
+        const track = rootStyles.getPropertyValue("--scrollbar-track").trim() || "#0a0a0a";
+        const thumb = rootStyles.getPropertyValue("--scrollbar-thumb").trim() || "#4a4a4a";
+        const hover = rootStyles.getPropertyValue("--scrollbar-thumb-hover").trim() || "#666666";
+
+        let styleEl = doc.getElementById("ggzinko-scrollbar-theme");
+        if (!styleEl) {
+          styleEl = doc.createElement("style");
+          styleEl.id = "ggzinko-scrollbar-theme";
+          doc.head.appendChild(styleEl);
+        }
+
+        styleEl.textContent = `
+          * {
+            scrollbar-width: thin;
+            scrollbar-color: ${thumb} ${track};
+          }
+          *::-webkit-scrollbar { width: 12px; height: 12px; }
+          *::-webkit-scrollbar-track { background: ${track}; }
+          *::-webkit-scrollbar-thumb {
+            background: ${thumb};
+            border-radius: 999px;
+            border: 2px solid ${track};
+          }
+          *::-webkit-scrollbar-thumb:hover { background: ${hover}; }
+        `;
+      } catch {
+      }
+    }
+
+    function goBack() {
+      document.getElementById("activitiesPage").style.display = "none";
+      document.getElementById("home").style.display = "flex";
+      const gameFrame = document.getElementById("gameFrame");
+      const proxyFrame = document.getElementById("proxyFrame");
+      if (activeActivityType === "proxy") {
+        setPanel("home");
+        stopProxyLocationSync();
+        setProxyLoading(false);
+        proxyFrame.src = "about:blank";
+        proxyHistory = [];
+        proxyHistoryIndex = -1;
+        proxyLastSyncedUrl = "";
+        updateProxyToolbarState();
+      } else {
+        setPanel("games");
+        gameFrame.src = "";
+      }
+      activeActivityType = null;
+      setPlushHidden(false);
+    }
+
+    function goFullscreen() {
+      const iframe =
+        activeActivityType === "proxy"
+          ? document.getElementById("proxyFrame")
+          : document.getElementById("gameFrame");
+      if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+      } else if (iframe.webkitRequestFullscreen) {
+        iframe.webkitRequestFullscreen();
+      } else if (iframe.msRequestFullscreen) {
+        iframe.msRequestFullscreen();
+      }
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "'") return;
+
+      const target = event.target;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      event.preventDefault();
+      location.replace("https://classroom.google.com");
+    });
+
+    document.getElementById("proxyUrlBar").addEventListener("keydown", async (event) => {
+      if (event.key !== "Enter") return;
+      event.preventDefault();
+      await proxyGoFromBar();
+    });
+
+    document.getElementById("proxyFrame").addEventListener("load", () => {
+      if (activeActivityType === "proxy") {
+        setProxyLoading(false);
+      }
+    });
+
+    updateProxyToolbarState();
+
+  </script>
+
+
+
+</body></html>
